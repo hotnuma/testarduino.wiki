@@ -1,8 +1,8 @@
-#### Install Arduino IDE
+#### Reference docs
 
-https://www.arduino.cc/en/Guide/Linux
-
-#### Pinout
+* Install Arduino IDE
+    
+    https://www.arduino.cc/en/Guide/Linux
 
 * Uno Rev 3
     
