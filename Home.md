@@ -12,4 +12,13 @@
     
     https://www.researchgate.net/profile/Mahmoud-Mansour-15/publication/346956114/figure/fig3/AS:967652583436288@1607717762061/Arduino-Pro-mini-pinout-diagram.jpg
 
+#### Thermistors
+    
+* Steinhart–Hart equation
+    
+    https://en.wikipedia.org/wiki/Steinhart%E2%80%93Hart_equation
+
+* Thermistor Calculator
+    
+    https://www.thinksrs.com/downloads/programs/therm%20calc/ntccalibrator/ntccalculator.html
 
