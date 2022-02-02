@@ -31,3 +31,14 @@
     
     https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide  
     https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide/arduino-code
+
+#### Analog reading
+    
+* Links
+    
+    https://www.arduino.cc/reference/en/language/functions/analog-io/analogreference/  
+    https://skillbank.co.uk/arduino/measure.htm  
+    https://skillbank.co.uk/arduino/adc.htm  
+    https://www.gammon.com.au/adc  
+    https://www.youtube.com/watch?v=xI_qU2auVx8  
+    https://github.com/SensorsIot/ADC_Test/blob/master/ADC_Test.ino
