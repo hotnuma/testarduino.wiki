@@ -26,3 +26,8 @@
     
     https://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/  
     https://robertvicol.com/tech/arduino-measuring-temperature-with-ntc-steinhart-hart-formula/
+
+* MCP9808
+    
+    https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide  
+    https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide/arduino-code
