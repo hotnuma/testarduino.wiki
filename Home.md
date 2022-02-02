@@ -22,3 +22,6 @@
     
     https://www.thinksrs.com/downloads/programs/therm%20calc/ntccalibrator/ntccalculator.html
 
+* Thermistor tutorial
+    
+    https://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/
