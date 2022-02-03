@@ -42,3 +42,10 @@
     https://www.gammon.com.au/adc  
     https://www.youtube.com/watch?v=xI_qU2auVx8  
     https://github.com/SensorsIot/ADC_Test/blob/master/ADC_Test.ino
+
+* Filter sensor data
+    
+    https://maker.pro/arduino/tutorial/how-to-clean-up-noisy-sensor-data-with-a-moving-average-filter  
+    https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/  
+    https://arduinogetstarted.com/faq/how-to-filter-noise-from-sensor
+
