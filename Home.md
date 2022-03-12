@@ -7,7 +7,7 @@
 * Pro Mini
     
     https://www.researchgate.net/profile/Mahmoud-Mansour-15/publication/346956114/figure/fig3/AS:967652583436288@1607717762061/Arduino-Pro-mini-pinout-diagram.jpg  
-    [https://www.arduino.cc/en/uploads/Main/schematic](https://www.arduino.cc/en/uploads/Main/Arduino-Pro-Mini-schematic.pdf)
+    [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino-Pro-Mini-schematic.pdf)
 
 
 * Uno Rev 3
