@@ -1,4 +1,4 @@
-**[ Home | [Manjaro](https://github.com/hotnuma/sysconfig/wiki/Manjaro) | [Raspi](https://github.com/hotnuma/sysconfig/wiki/Raspi) | [Xubuntu](https://github.com/hotnuma/sysconfig/wiki/Xubuntu) ]**
+**[ Home | [Other](https://github.com/hotnuma/testarduino/wiki/Other) ]**
 
 #### Reference docs
 
