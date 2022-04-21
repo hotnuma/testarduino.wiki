@@ -10,10 +10,10 @@
     
     [https://forums.futura-sciences.com/pinout](https://forums.futura-sciences.com/attachments/electronique/385612d1553182399-utilisation-spi-arduino-controler-un-generateur-arduino-pin.png)  
     [https://content.arduino.cc/pinout](https://content.arduino.cc/assets/Pinout-UNOrev3_latest.png)
+    [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf)
 
 * Pro Mini
     
-    [https://www.researchgate.net/pinout](https://www.researchgate.net/profile/Mahmoud-Mansour-15/publication/346956114/figure/fig3/AS:967652583436288@1607717762061/Arduino-Pro-mini-pinout-diagram.jpg)  
     [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino-Pro-Mini-schematic.pdf)
 
 #### EEPROM
