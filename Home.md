@@ -9,7 +9,7 @@
 * Uno Rev 3
     
     [https://forums.futura-sciences.com/pinout](https://forums.futura-sciences.com/attachments/electronique/385612d1553182399-utilisation-spi-arduino-controler-un-generateur-arduino-pin.png)  
-    [https://content.arduino.cc/pinout](https://content.arduino.cc/assets/Pinout-UNOrev3_latest.png)
+    [https://content.arduino.cc/pinout](https://content.arduino.cc/assets/Pinout-UNOrev3_latest.png)  
     [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf)
 
 * Pro Mini
