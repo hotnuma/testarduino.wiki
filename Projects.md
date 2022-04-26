@@ -1,4 +1,4 @@
-**[ [Home](https://github.com/hotnuma/testarduino/wiki) | Other ]**
+**[ [Home](https://github.com/hotnuma/testarduino/wiki) | Projects ]**
 
 #### Capacity
 
