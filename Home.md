@@ -19,13 +19,13 @@
 
 #### Power supply
 
-* circuit protection &amp; failing 7805 regulator question | All About Circuits
+* 7805 protection
     
     [https://forum.allaboutcircuits.com/threads/circuit-protectio](https://forum.allaboutcircuits.com/threads/circuit-protection-failing-7805-regulator-question.57345/)
 
-* LM317_Typical Application Reference Design | DC to DC Single Output Power Supplies | Arrow.com
+* LM317
     
-    [https://www.arrow.com/en/reference-designs/typical-applicati](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)
+    [https://www.arrow.com/en/reference-designs/](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)
 
 * TP 8350 5V Boost converter
     
@@ -48,7 +48,7 @@
     https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/  
     https://arduinogetstarted.com/faq/how-to-filter-noise-from-sensor
 
-* arduino ADC input fluctuations, why? - Hardware / Troubleshooting - Arduino Forum
+* ADC input fluctuations
     
     [https://forum.arduino.cc/t/arduino-adc-input-fluctuations-wh](https://forum.arduino.cc/t/arduino-adc-input-fluctuations-why/27278/11)
 
@@ -56,7 +56,7 @@
     
     https://docs.arduino.cc/built-in-examples/analog/Smoothing
 
-* TL431_basic_linear_regulator_options_ENG.png (Image PNG, 2476 × 1208 pixels) - Redimensionnée (42%)
+* TL431
     
     [https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_ba](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)
 
