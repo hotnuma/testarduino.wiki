@@ -32,6 +32,33 @@ https://www.youtube.com/watch?v=BXcJxeEQo-M
     https://www.youtube.com/watch?v=vylLnOy6aeY  
     https://www.youtube.com/watch?v=eAwxgJTNV4g
 
+#### TCXO / OCXO
+
+* PPM Clock accuracy examples
+    
+    https://www.best-microcontroller-projects.com/ppm.html
+
+* Replacing the crystal with a TCXO
+    
+    [https://forum.arduino.cc/t/replacing-the-crystal-with-a-tcxo](https://forum.arduino.cc/t/replacing-the-crystal-with-a-tcxo/606785/30)
+    [https://forum.arduino.cc/t/replacing-the-crystal-with-a-tcxo](https://forum.arduino.cc/t/replacing-the-crystal-with-a-tcxo/606785)
+
+* Arduino based accurate timer with TCXO/OCXO
+    
+    [https://forum.arduino.cc/t/arduino-based-accurate-timer-with](https://forum.arduino.cc/t/arduino-based-accurate-timer-with-tcxo-ocxo/292727)
+
+* Crystal compensation for temp and voltage
+    
+    [https://electronics.stackexchange.com/questions/425407/cryst](https://electronics.stackexchange.com/questions/425407/crystal-compensation-for-temp-and-voltage)
+
+* Constant Temperature Circuit
+    
+    [https://circuitsarchive.org/circuits/various/constant-temper](https://circuitsarchive.org/circuits/various/constant-temperature-circuit/)
+
+* Oven Controllers
+    
+    http://techlib.com/electronics/ovenckts.htm
+
 #### Other
 
 * Build a crystal oscillator
