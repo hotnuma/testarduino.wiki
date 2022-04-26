@@ -34,6 +34,10 @@ https://www.youtube.com/watch?v=BXcJxeEQo-M
 
 #### Other
 
+* Build a crystal oscillator
+    
+    https://www.youtube.com/watch?v=blalAktxFoI
+
 * Circuit Collection of the Programmable Unijunction Transistor (PUT) . : 16 Steps - Instructables
     
     [https://www.instructables.com/Circuit-Collection-of-the-Prog](https://www.instructables.com/Circuit-Collection-of-the-Programmable-Unijunction/)
