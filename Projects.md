@@ -4,7 +4,7 @@
 
 * DIY Simple Autorange Capacitance Meter (10pF-10000microF) - Hackster.io
     
-    [https://www.hackster.io/mircemk/diy-simple-autorange-capacit](https://www.hackster.io/mircemk/diy-simple-autorange-capacitance-meter-10pf-10000microf-e6e797)
+    [https://www.hackster.io/mircemk/capacity](https://www.hackster.io/mircemk/diy-simple-autorange-capacitance-meter-10pf-10000microf-e6e797)
 
 #### Frequency
 
