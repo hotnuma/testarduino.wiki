@@ -1,4 +1,4 @@
-**[ Home | [Other](https://github.com/hotnuma/testarduino/wiki/Other) ]**
+**[ Home | [Projects](https://github.com/hotnuma/testarduino/wiki/Projects) ]**
 
 #### Reference docs
 
