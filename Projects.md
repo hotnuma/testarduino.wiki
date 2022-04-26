@@ -1,4 +1,4 @@
-**[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Osc](https://github.com/hotnuma/testarduino/wiki/Osc) | Projects ]**
+**[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Oscillators](https://github.com/hotnuma/testarduino/wiki/Oscillators) | Projects ]**
 
 #### Mesure
 
