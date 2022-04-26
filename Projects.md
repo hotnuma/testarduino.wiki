@@ -33,4 +33,13 @@
     
     [https://create.arduino.cc/projecthub/ambhatt/frequency](https://create.arduino.cc/projecthub/ambhatt/frequency-and-duty-cycle-measurement-using-arduino-1e4896)
 
+#### Other
+
+* Amazing Idea For Your Electronics Lab | Very Useful Gadget For Your Electronics Lab - YouTube
+    
+    https://www.youtube.com/watch?v=SEWL6WQhWuQ
+
+* Tata bye bye 9 volt battery - YouTube
+    
+    https://www.youtube.com/watch?v=v23h1UVU2LY
 
