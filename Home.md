@@ -21,7 +21,7 @@
 
 * 7805 protection
     
-    [https://forum.allaboutcircuits.com/threads/circuit-protectio](https://forum.allaboutcircuits.com/threads/circuit-protection-failing-7805-regulator-question.57345/)
+    [https://forum.allaboutcircuits.com/](https://forum.allaboutcircuits.com/threads/circuit-protection-failing-7805-regulator-question.57345/)
 
 * LM317
     
