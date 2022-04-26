@@ -1,4 +1,4 @@
-**[ Home | [Osc](https://github.com/hotnuma/testarduino/wiki/Osc) | [Projects](https://github.com/hotnuma/testarduino/wiki/Projects) ]**
+**[ Home | [Oscillators](https://github.com/hotnuma/testarduino/wiki/Oscillators) | [Projects](https://github.com/hotnuma/testarduino/wiki/Projects) ]**
 
 #### Reference docs
 
