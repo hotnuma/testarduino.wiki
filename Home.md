@@ -30,7 +30,21 @@
 * TP 8350 5V Boost converter
     
     https://www.electroschematics.com/pfm-module-circuit-surgery/
+
+#### Voltage Reference
+
+* TL431
     
+    [https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_ba](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)
+
+* Référence de tension externe 2,50 V sur Arduino Uno avec un TL431
+    
+    https://tutoduino.fr/blog-tension-de-reference/
+
+* 2.5v arduino external reference. TL431 / LM336 - Using Arduino / Project Guidance - Arduino Forum
+    
+    [https://forum.arduino.cc/t/2-5v-arduino-external-reference-t](https://forum.arduino.cc/t/2-5v-arduino-external-reference-tl431-lm336/311173)
+
 #### Analog reading
     
 * Links
@@ -55,18 +69,6 @@
 * Smoothing Readings From an Analog Input | Arduino Documentation | Arduino Documentation
     
     https://docs.arduino.cc/built-in-examples/analog/Smoothing
-
-* TL431
-    
-    [https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_ba](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)
-
-* Référence de tension externe 2,50 V sur Arduino Uno avec un TL431
-    
-    https://tutoduino.fr/blog-tension-de-reference/
-
-* 2.5v arduino external reference. TL431 / LM336 - Using Arduino / Project Guidance - Arduino Forum
-    
-    [https://forum.arduino.cc/t/2-5v-arduino-external-reference-t](https://forum.arduino.cc/t/2-5v-arduino-external-reference-tl431-lm336/311173)
 
 * RitonDuino: ARDUINO : les performances de l'ADC
     
