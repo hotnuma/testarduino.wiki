@@ -54,6 +54,30 @@
     https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/  
     https://arduinogetstarted.com/faq/how-to-filter-noise-from-sensor
 
+* arduino ADC input fluctuations, why? - Hardware / Troubleshooting - Arduino Forum
+    
+    [https://forum.arduino.cc/t/arduino-adc-input-fluctuations-wh](https://forum.arduino.cc/t/arduino-adc-input-fluctuations-why/27278/11)
+
+* Smoothing Readings From an Analog Input | Arduino Documentation | Arduino Documentation
+    
+    https://docs.arduino.cc/built-in-examples/analog/Smoothing
+
+* TL431_basic_linear_regulator_options_ENG.png (Image PNG, 2476 × 1208 pixels) - Redimensionnée (42%)
+    
+    [https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_ba](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)
+
+* Référence de tension externe 2,50 V sur Arduino Uno avec un TL431
+    
+    https://tutoduino.fr/blog-tension-de-reference/
+
+* 2.5v arduino external reference. TL431 / LM336 - Using Arduino / Project Guidance - Arduino Forum
+    
+    [https://forum.arduino.cc/t/2-5v-arduino-external-reference-t](https://forum.arduino.cc/t/2-5v-arduino-external-reference-tl431-lm336/311173)
+
+* RitonDuino: ARDUINO : les performances de l'ADC
+    
+    [http://riton-duino.blogspot.com/2018/11/arduino-les-performa](http://riton-duino.blogspot.com/2018/11/arduino-les-performances-de-ladc.html)
+
 #### Other
 
 * Read/write EEPROM
