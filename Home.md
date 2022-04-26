@@ -17,12 +17,6 @@
     [https://adduino.com/pinout](https://adduino.com/wp-content/uploads/2020/12/arduino-pro-mini-pinout-pins-atmega328p-complete-pin-diagram-1024x470.png)  
     [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino-Pro-Mini-schematic.pdf)
 
-#### EEPROM
-
-* Howto
-    
-    https://www.youtube.com/watch?v=Sus96TzvjT4
-
 #### Temperature
     
 * Steinhart–Hart equation
@@ -43,3 +37,8 @@
     https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide  
     https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide/arduino-code
 
+#### Other
+
+* Read/write EEPROM
+    
+    https://www.youtube.com/watch?v=Sus96TzvjT4
