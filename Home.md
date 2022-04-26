@@ -17,6 +17,20 @@
     [https://adduino.com/pinout](https://adduino.com/wp-content/uploads/2020/12/arduino-pro-mini-pinout-pins-atmega328p-complete-pin-diagram-1024x470.png)  
     [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino-Pro-Mini-schematic.pdf)
 
+#### Power supply
+
+* circuit protection &amp; failing 7805 regulator question | All About Circuits
+    
+    [https://forum.allaboutcircuits.com/threads/circuit-protectio](https://forum.allaboutcircuits.com/threads/circuit-protection-failing-7805-regulator-question.57345/)
+
+* LM317_Typical Application Reference Design | DC to DC Single Output Power Supplies | Arrow.com
+    
+    [https://www.arrow.com/en/reference-designs/typical-applicati](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)
+
+* TP 8350 5V Boost converter
+    
+    https://www.electroschematics.com/pfm-module-circuit-surgery/
+    
 #### Analog reading
     
 * Links
