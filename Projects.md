@@ -16,6 +16,10 @@
 
 #### Frequency
 
+* Frequency Counter using Arduino Timers
+    
+    https://www.youtube.com/watch?v=NSehw7A5bzY
+
 * GPS-based frequency counter library
     
     https://github.com/JChristensen/gpsFreq  
