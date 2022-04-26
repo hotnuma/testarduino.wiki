@@ -16,6 +16,11 @@
 
 #### Frequency
 
+* GPS-based frequency counter library
+    
+    https://github.com/JChristensen/gpsFreq  
+    https://forum.arduino.cc/t/gps-based-frequency-counter-library/142495
+
 * Frequency Meter Up to 6.5MHz
     
     [https://www.hackster.io/mircemk/frequency-meter](https://www.hackster.io/mircemk/diy-simple-frequency-meter-up-to-6-5mhz-6b496e)
