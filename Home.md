@@ -67,6 +67,10 @@
 
 #### Temperature
     
+* Guide des capteurs de température LM35, LM335 et LM34 avec Arduino - Raspberryme
+    
+    [https://www.raspberryme.com/guide-des-capteurs-de-temperatur](https://www.raspberryme.com/guide-des-capteurs-de-temperature-lm35-lm335-et-lm34-avec-arduino/)
+
 * Steinhart–Hart equation
     
     https://en.wikipedia.org/wiki/Steinhart%E2%80%93Hart_equation
