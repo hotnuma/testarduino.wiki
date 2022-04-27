@@ -16,7 +16,7 @@
 
 #### Frequency
 
-    * Gammon Forum : Electronics : Microprocessors : Timers and counters
+* Gammon Forum : Electronics : Microprocessors : Timers and counters
     
     https://www.gammon.com.au/timers
 
