@@ -16,6 +16,10 @@
 
 #### Frequency
 
+    * Gammon Forum : Electronics : Microprocessors : Timers and counters
+    
+    https://www.gammon.com.au/timers
+
 * Frequency Counter using Arduino Timers
     
     https://www.youtube.com/watch?v=NSehw7A5bzY
