@@ -17,6 +17,10 @@
     [https://adduino.com/pinout](https://adduino.com/wp-content/uploads/2020/12/arduino-pro-mini-pinout-pins-atmega328p-complete-pin-diagram-1024x470.png)  
     [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino-Pro-Mini-schematic.pdf)
 
+* Circuit handbook
+    
+    http://zpostbox.ru/index_e.html
+
 #### Power supply
 
 * 7805 protection
