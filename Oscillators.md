@@ -2,11 +2,10 @@
 
 #### 1Hz oscillators
 
-http://www.hackersbench.com/Projects/1Hz/schematic.jpg  
+[https://www.sonelec-musique.com/electronique_realisations_ba](https://www.sonelec-musique.com  /electronique_realisations_base_temps_001.html)
 http://hackersbench.com/Projects/1Hz/  
 [https://www.electronicspoint.com/forums/threads/1hz-timebase](https://www.electronicspoint.com/forums/threads/1hz-timebase-question.246661/)  
 https://www.youtube.com/watch?v=LnpePwbIpTg  
-[https://www.sonelec-musique.com/electronique_realisations_ba](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)
 
 #### Colpitts oscillator
 
