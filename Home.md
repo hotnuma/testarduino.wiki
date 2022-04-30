@@ -98,3 +98,65 @@
 * Read/write EEPROM
     
     https://www.youtube.com/watch?v=Sus96TzvjT4
+
+#### Divers
+
+* Temperature controlled OCXO xtal oven
+    
+    http://romanblack.com/xoven.htm
+
+* Worlds Smallest Cheapest DIY Temperature Controlled Oven - Page 1
+    
+    [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)
+
+* 32768 oscillator – Recherche Google
+    
+    [https://www.google.com/search?q=32768+oscillator&client=ubun](https://www.google.com/search?q=32768+oscillator&client=ubuntu&hs=bNd&channel=fs&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjBx5qp3rX3AhWK3YUKHQLgB_kQ_AUoAXoECAIQAw&biw=1051&bih=737&dpr=1)
+
+* Craig&#39;s Thermostat Circuits
+    
+    https://www.craig.copperleife.com/tech/thermo/
+
+* EXPERIMENTS SECTION &lt;br&gt; Electronic Thermostat
+    
+    https://www.electronicszone.it/testing/electhermostat_en.php
+
+* Binary Counters
+    
+    [https://www.abcelectronique.com/annuaire/montages/cache/3390](https://www.abcelectronique.com/annuaire/montages/cache/3390/sonnerie-telephonique.html)
+
+* accurate arduino frequency counter - Recherche Google
+    
+    [https://www.google.com/search?client=ubuntu&hs=EZc&channel=f](https://www.google.com/search?client=ubuntu&hs=EZc&channel=fs&q=accurate+arduino+frequency+counter&spell=1&sa=X&ved=2ahUKEwi6qJzY0rX3AhXRy4UKHVodBL0QBSgAegQIARA3&biw=1047&bih=737&dpr=1)
+
+* Frequency Measurement via Arduino Timer
+    
+    https://www.youtube.com/watch?v=fq4rNQ84kec
+
+* #199: Measuring coil inductance and IF transformer resonant frequency - YouTube
+    
+    https://www.youtube.com/watch?v=Ff5xOENID7w&t=495s
+
+* DL4YHF&#39;s Ham Radio and Homebrew Homepage
+    
+    https://www.qsl.net/dl4yhf/dcf77_osc/index.html
+
+* arduino replace ceramic resonator with external oscillator – Recherche Google
+    
+    [https://www.google.com/search?q=arduino+replace+ceramic+reso](https://www.google.com/search?q=arduino+replace+ceramic+resonator+with+external+oscillator&client=ubuntu&channel=fs&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjFoO-6mLj3AhURgs4BHQ1iChsQ_AUoAnoECAEQBA&biw=1047&bih=737&dpr=1)
+
+* Making Arduino timing more precise
+    
+    https://lygte-info.dk/project/PrecisionTime%20UK.html
+
+* Binary Counters, Delay, Telephone Ring Gen, Meter
+    
+    http://www.bowdenshobbycircuits.info/page11.htm
+
+* 32768 Hz.jpg (Image JPEG, 1582 × 819 pixels) - Redimensionnée (97%)
+    
+    https://www.edaboard.com/attachments/32768-hz-jpg.138311/
+
+* The Art of “Manhattan” Style Circuit Construction | San Diego Makers Guild
+    
+    [http://www.sdmakersguild.org/the-art-of-manhattan-style-circ](http://www.sdmakersguild.org/the-art-of-manhattan-style-circuit-construction/)
