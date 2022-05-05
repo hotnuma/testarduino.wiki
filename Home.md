@@ -59,8 +59,8 @@
 
 * Filter sensor data
     
-    [https://forum.arduino.cc/t/arduino-adc-input-fluctuations-wh](https://forum.arduino.cc/t/arduino-adc-input-fluctuations-why/27278/11)
-    https://docs.arduino.cc/built-in-examples/analog/Smoothing
+    [https://forum.arduino.cc/t/arduino-adc-input-fluctuations-wh](https://forum.arduino.cc/t/arduino-adc-input-fluctuations-why/27278/11)  
+    https://docs.arduino.cc/built-in-examples/analog/Smoothing  
     https://maker.pro/arduino/tutorial/how-to-clean-up-noisy-sensor-data-with-a-moving-average-filter  
     https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/  
     https://arduinogetstarted.com/faq/how-to-filter-noise-from-sensor
