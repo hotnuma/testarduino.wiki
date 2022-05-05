@@ -12,6 +12,10 @@
 
 #### 1Hz oscillators
 
+* 32768 oscillator – Recherche Google
+    
+    [https://www.google.com/search?q=32768+oscillator&client=ubun](https://www.google.com/search?q=32768+oscillator&client=ubuntu&hs=bNd&channel=fs&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjBx5qp3rX3AhWK3YUKHQLgB_kQ_AUoAXoECAIQAw&biw=1051&bih=737&dpr=1)
+
 [https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
 http://hackersbench.com/Projects/1Hz/  
 [https://www.electronicspoint.com/forums/threads/1hz-timebase](https://www.electronicspoint.com/forums/threads/1hz-timebase-question.246661/)  
