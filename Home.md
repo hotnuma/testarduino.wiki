@@ -70,15 +70,3 @@
 * Read/write EEPROM
     
     https://www.youtube.com/watch?v=Sus96TzvjT4
-
-* Circuit handbook
-    
-    http://zpostbox.ru/index_e.html
-
-* DL4YHF's Ham Radio and Homebrew Homepage
-    
-    https://www.qsl.net/dl4yhf/dcf77_osc/index.html
-
-* The Art of Manhattan Style
-    
-    [http://www.sdmakersguild.org/the-art-of-manhattan-style-circ](http://www.sdmakersguild.org/the-art-of-manhattan-style-circuit-construction/)
