@@ -1,5 +1,15 @@
 **[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | Oscillators | [Projects](https://github.com/hotnuma/testarduino/wiki/Projects) ]**
 
+#### Oven control
+
+* Temperature controlled xtal oven
+    
+    http://romanblack.com/xoven.htm
+
+* Temperature Controlled Oven
+    
+    [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)
+
 #### 1Hz oscillators
 
 [https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
