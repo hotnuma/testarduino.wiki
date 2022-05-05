@@ -1,5 +1,4 @@
-**[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Oscillators](https://github.com/hotnuma/testarduino/wiki/Oscillators) | Projects ]**
-
+**[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | Counters](https://github.com/hotnuma/testarduino/wiki/Counters) | [Mesure](https://github.com/hotnuma/testarduino/wiki/Mesure) | [Oscillators](https://github.com/hotnuma/testarduino/wiki/Oscillators) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 #### Capacity / Inductance
 
 * DIY Simple Autorange Capacitance Meter (10pF-10000microF) - Hackster.io
