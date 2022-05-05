@@ -81,22 +81,6 @@
     
     https://www.qsl.net/dl4yhf/dcf77_osc/index.html
 
-* arduino replace ceramic resonator with external oscillator – Recherche Google
-    
-    [https://www.google.com/search?q=arduino+replace+ceramic+reso](https://www.google.com/search?q=arduino+replace+ceramic+resonator+with+external+oscillator&client=ubuntu&channel=fs&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjFoO-6mLj3AhURgs4BHQ1iChsQ_AUoAnoECAEQBA&biw=1047&bih=737&dpr=1)
-
-* Making Arduino timing more precise
-    
-    https://lygte-info.dk/project/PrecisionTime%20UK.html
-
-* Binary Counters, Delay, Telephone Ring Gen, Meter
-    
-    http://www.bowdenshobbycircuits.info/page11.htm
-
-* 32768 Hz.jpg (Image JPEG, 1582 × 819 pixels) - Redimensionnée (97%)
-    
-    https://www.edaboard.com/attachments/32768-hz-jpg.138311/
-
 * The Art of “Manhattan” Style Circuit Construction | San Diego Makers Guild
     
     [http://www.sdmakersguild.org/the-art-of-manhattan-style-circ](http://www.sdmakersguild.org/the-art-of-manhattan-style-circuit-construction/)
