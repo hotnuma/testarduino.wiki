@@ -101,14 +101,6 @@
 
 #### Divers
 
-* Temperature controlled OCXO xtal oven
-    
-    http://romanblack.com/xoven.htm
-
-* Worlds Smallest Cheapest DIY Temperature Controlled Oven - Page 1
-    
-    [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)
-
 * 32768 oscillator – Recherche Google
     
     [https://www.google.com/search?q=32768+oscillator&client=ubun](https://www.google.com/search?q=32768+oscillator&client=ubuntu&hs=bNd&channel=fs&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjBx5qp3rX3AhWK3YUKHQLgB_kQ_AUoAXoECAIQAw&biw=1051&bih=737&dpr=1)
