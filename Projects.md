@@ -14,13 +14,3 @@
     
     https://www.youtube.com/watch?v=_M_iC_AAjxo&t=109s
 
-#### Other
-
-* Amazing Idea For Your Electronics Lab | Very Useful Gadget For Your Electronics Lab - YouTube
-    
-    https://www.youtube.com/watch?v=SEWL6WQhWuQ
-
-* Tata bye bye 9 volt battery - YouTube
-    
-    https://www.youtube.com/watch?v=v23h1UVU2LY
-
