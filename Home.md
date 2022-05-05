@@ -101,14 +101,6 @@
 
 #### Divers
 
-* Craig&#39;s Thermostat Circuits
-    
-    https://www.craig.copperleife.com/tech/thermo/
-
-* EXPERIMENTS SECTION &lt;br&gt; Electronic Thermostat
-    
-    https://www.electronicszone.it/testing/electhermostat_en.php
-
 * Binary Counters
     
     [https://www.abcelectronique.com/annuaire/montages/cache/3390](https://www.abcelectronique.com/annuaire/montages/cache/3390/sonnerie-telephonique.html)
