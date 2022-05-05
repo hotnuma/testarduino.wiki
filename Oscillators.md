@@ -10,6 +10,14 @@
     
     [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)
 
+* Craig's Thermostat Circuits
+    
+    https://www.craig.copperleife.com/tech/thermo/
+
+* Electronic Thermostat
+    
+    https://www.electronicszone.it/testing/electhermostat_en.php
+
 #### 1Hz oscillators
 
 * 32768 oscillator – Recherche Google
