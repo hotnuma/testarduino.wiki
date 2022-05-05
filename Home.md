@@ -101,10 +101,6 @@
 
 #### Divers
 
-* 32768 oscillator – Recherche Google
-    
-    [https://www.google.com/search?q=32768+oscillator&client=ubun](https://www.google.com/search?q=32768+oscillator&client=ubuntu&hs=bNd&channel=fs&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjBx5qp3rX3AhWK3YUKHQLgB_kQ_AUoAXoECAIQAw&biw=1051&bih=737&dpr=1)
-
 * Craig&#39;s Thermostat Circuits
     
     https://www.craig.copperleife.com/tech/thermo/
