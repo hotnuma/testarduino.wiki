@@ -6,6 +6,22 @@
     
     [https://www.abcelectronique.com/annuaire/montages/cache/3390](https://www.abcelectronique.com/annuaire/montages/cache/3390/sonnerie-telephonique.html)
 
+* arduino replace ceramic resonator with external oscillator – Recherche Google
+    
+    [https://www.google.com/search?q=arduino+replace+ceramic+reso](https://www.google.com/search?q=arduino+replace+ceramic+resonator+with+external+oscillator&client=ubuntu&channel=fs&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjFoO-6mLj3AhURgs4BHQ1iChsQ_AUoAnoECAEQBA&biw=1047&bih=737&dpr=1)
+
+* Making Arduino timing more precise
+    
+    https://lygte-info.dk/project/PrecisionTime%20UK.html
+
+* Binary Counters, Delay, Telephone Ring Gen, Meter
+    
+    http://www.bowdenshobbycircuits.info/page11.htm
+
+* 32768 Hz.jpg (Image JPEG, 1582 × 819 pixels) - Redimensionnée (97%)
+    
+    https://www.edaboard.com/attachments/32768-hz-jpg.138311/
+
 * accurate arduino frequency counter - Recherche Google
     
     [https://www.google.com/search?client=ubuntu&hs=EZc&channel=f](https://www.google.com/search?client=ubuntu&hs=EZc&channel=fs&q=accurate+arduino+frequency+counter&spell=1&sa=X&ved=2ahUKEwi6qJzY0rX3AhXRy4UKHVodBL0QBSgAegQIARA3&biw=1047&bih=737&dpr=1)
