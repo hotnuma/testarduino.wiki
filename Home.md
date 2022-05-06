@@ -41,12 +41,12 @@
     
 * analogReference
     
-    [https://www.arduino.cc/reference/](https://www.arduino.cc/reference/en/language/functions/analog-io/analogreference/)
+    [https://www.arduino.cc/reference/...](https://www.arduino.cc/reference/en/language/functions/analog-io/analogreference/)
 
 * Moving average filter
     
     [https://maker.pro/arduino/tutorial/...](https://maker.pro/arduino/tutorial/how-to-clean-up-noisy-sensor-data-with-a-moving-average-filter)  
-    [https://docs.arduino.cc/built-in-examples/](https://docs.arduino.cc/built-in-examples/analog/Smoothing)  
+    [https://docs.arduino.cc/built-in-examples/...](https://docs.arduino.cc/built-in-examples/analog/Smoothing)  
     [https://www.megunolink.com/articles/...](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/)  
 
 #### Other
