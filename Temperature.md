@@ -23,3 +23,21 @@
     
     https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide  
     https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide/arduino-code
+
+#### Oven control
+
+* Temperature controlled xtal oven
+    
+    http://romanblack.com/xoven.htm
+
+* Temperature Controlled Oven
+    
+    [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)
+
+* Craig's Thermostat Circuits
+    
+    https://www.craig.copperleife.com/tech/thermo/
+
+* Electronic Thermostat
+    
+    https://www.electronicszone.it/testing/electhermostat_en.php
