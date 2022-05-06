@@ -8,7 +8,7 @@
 
 #### Frequency
 
-* Frequency Measurement via Arduino Timer
+* Frequency Measurement via Timer 1
     
     https://www.youtube.com/watch?v=fq4rNQ84kec
 
