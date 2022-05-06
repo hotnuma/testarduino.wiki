@@ -1,1 +1,0 @@
-**[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Counters](https://github.com/hotnuma/testarduino/wiki/Counters) | [Oscillators](https://github.com/hotnuma/testarduino/wiki/Oscillators) | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
