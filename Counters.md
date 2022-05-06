@@ -2,10 +2,6 @@
 
 #### Counters
 
-* arduino replace ceramic resonator with external oscillator – Recherche Google
-    
-    [https://www.google.com/search?q=arduino+replace+ceramic+reso](https://www.google.com/search?q=arduino+replace+ceramic+resonator+with+external+oscillator&client=ubuntu&channel=fs&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjFoO-6mLj3AhURgs4BHQ1iChsQ_AUoAnoECAEQBA&biw=1047&bih=737&dpr=1)
-
 * Making Arduino timing more precise
     
     https://lygte-info.dk/project/PrecisionTime%20UK.html
