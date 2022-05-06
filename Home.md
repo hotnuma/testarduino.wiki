@@ -48,7 +48,6 @@
     [https://maker.pro/arduino/tutorial/...](https://maker.pro/arduino/tutorial/how-to-clean-up-noisy-sensor-data-with-a-moving-average-filter)  
     [https://docs.arduino.cc/built-in-examples/](https://docs.arduino.cc/built-in-examples/analog/Smoothing)  
     [https://www.megunolink.com/articles/...](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/)  
-    [https://arduinogetstarted.com/faq/...](https://arduinogetstarted.com/faq/how-to-filter-noise-from-sensor)
 
 #### Other
 
