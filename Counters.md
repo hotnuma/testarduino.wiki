@@ -6,10 +6,6 @@
     
     https://lygte-info.dk/project/PrecisionTime%20UK.html
 
-* 32768 Hz.jpg (Image JPEG, 1582 × 819 pixels) - Redimensionnée (97%)
-    
-    https://www.edaboard.com/attachments/32768-hz-jpg.138311/
-
 * accurate arduino frequency counter - Recherche Google
     
     [https://www.google.com/search?client=ubuntu&hs=EZc&channel=f](https://www.google.com/search?client=ubuntu&hs=EZc&channel=fs&q=accurate+arduino+frequency+counter&spell=1&sa=X&ved=2ahUKEwi6qJzY0rX3AhXRy4UKHVodBL0QBSgAegQIARA3&biw=1047&bih=737&dpr=1)
