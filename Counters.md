@@ -6,10 +6,6 @@
     
     https://lygte-info.dk/project/PrecisionTime%20UK.html
 
-* Binary Counters, Delay, Telephone Ring Gen, Meter
-    
-    http://www.bowdenshobbycircuits.info/page11.htm
-
 * 32768 Hz.jpg (Image JPEG, 1582 × 819 pixels) - Redimensionnée (97%)
     
     https://www.edaboard.com/attachments/32768-hz-jpg.138311/
