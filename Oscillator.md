@@ -1,23 +1,5 @@
 **[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | Oscillator | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 
-#### Oven control
-
-* Temperature controlled xtal oven
-    
-    http://romanblack.com/xoven.htm
-
-* Temperature Controlled Oven
-    
-    [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)
-
-* Craig's Thermostat Circuits
-    
-    https://www.craig.copperleife.com/tech/thermo/
-
-* Electronic Thermostat
-    
-    https://www.electronicszone.it/testing/electhermostat_en.php
-
 #### 1Hz oscillators
 
 * Second time base
