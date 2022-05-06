@@ -2,10 +2,6 @@
 
 #### 1Hz oscillators
 
-* Second time base
-    
-    http://www.bowdenshobbycircuits.info/page11.htm  
-
 * Negative resistance oscillator
     
     [https://www.edaboard.com/threads/interesting-tcxo...](https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/)  
@@ -13,6 +9,7 @@
 
 * Pierce oscillator
     
+    http://www.bowdenshobbycircuits.info/page11.htm  
     https://electronics.stackexchange.com/questions/508425/  
     http://educypedia.karadimov.info/library/AN-400.pdf  
     [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
