@@ -6,13 +6,13 @@
     
     http://www.bowdenshobbycircuits.info/page11.htm  
 
-* 32768 Hz.jpg (Image JPEG, 1582 × 819 pixels) - Redimensionnée (97%)
+* Low frequency Pierce
+    
+    [https://electronics.stackexchange.com/...)
+
+* 32768 Hz oscillator
     
     https://www.edaboard.com/attachments/32768-hz-jpg.138311/
-
-* 32768 oscillator – Recherche Google
-    
-    [https://www.google.com/search?q=32768+oscillator&client=ubun](https://www.google.com/search?q=32768+oscillator&client=ubuntu&hs=bNd&channel=fs&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjBx5qp3rX3AhWK3YUKHQLgB_kQ_AUoAXoECAIQAw&biw=1051&bih=737&dpr=1)
 
 [https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
 http://hackersbench.com/Projects/1Hz/  
