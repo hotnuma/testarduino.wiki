@@ -24,6 +24,7 @@
     
     [https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
     http://hackersbench.com/Projects/1Hz/  
+    https://electronics.stackexchange.com/questions/547694/  
     https://www.youtube.com/watch?v=LnpePwbIpTg  
 
 #### Colpitts oscillator
