@@ -22,6 +22,7 @@
 
 * Second time base
     
+    http://www.bowdenshobbycircuits.info/page11.htm  
     [https://www.abcelectronique.com/annuaire/montages/cache/3390](https://www.abcelectronique.com/annuaire/montages/cache/3390/sonnerie-telephonique.html)
 
 * 32768 oscillator – Recherche Google
