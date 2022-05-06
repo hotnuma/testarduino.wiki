@@ -2,7 +2,7 @@
 
 #### 1Hz oscillators
 
-* Negative resistance oscillator
+* Negative resistance TCXO
     
     [https://www.edaboard.com/threads/interesting-tcxo...](https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/)  
     https://www.edaboard.com/attachments/32768-hz-jpg.138311/
