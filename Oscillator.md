@@ -17,7 +17,7 @@
 
 * Pierce oscillator
     
-    https://electronics.stackexchange.com/questions/508425/diy-pierce-oscillator-not-working
+    https://electronics.stackexchange.com/questions/508425/
 
 * CD4060
     
