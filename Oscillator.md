@@ -14,10 +14,11 @@
     
     https://www.edaboard.com/attachments/32768-hz-jpg.138311/
 
-[https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
-http://hackersbench.com/Projects/1Hz/  
-[https://www.electronicspoint.com/forums/threads/1hz-timebase](https://www.electronicspoint.com/forums/threads/1hz-timebase-question.246661/)  
-https://www.youtube.com/watch?v=LnpePwbIpTg  
+* CD4060
+    [https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
+    http://hackersbench.com/Projects/1Hz/  
+    [https://www.electronicspoint.com/forums/threads/1hz-timebase](https://www.electronicspoint.com/forums/threads/1hz-timebase-question.246661/)  
+    https://www.youtube.com/watch?v=LnpePwbIpTg  
 
 #### Colpitts oscillator
 
