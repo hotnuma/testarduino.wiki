@@ -4,7 +4,7 @@
     
 * Steinhart–Hart equation
     
-    https://en.wikipedia.org/wiki/Steinhart%E2%80%93Hart_equation
+    [https://en.wikipedia.org/wiki/Steinhart...](https://en.wikipedia.org/wiki/Steinhart%E2%80%93Hart_equation)
 
 * Thermistor Calculator
     
