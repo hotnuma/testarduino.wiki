@@ -27,10 +27,6 @@
     
     [https://www.arrow.com/en/reference-designs/](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)
 
-* TP 8350 5V Boost converter
-    
-    https://www.electroschematics.com/pfm-module-circuit-surgery/
-
 #### Voltage Reference
 
 * TL431
