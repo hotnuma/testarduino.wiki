@@ -17,7 +17,8 @@
 
 * Pierce oscillator
     
-    https://electronics.stackexchange.com/questions/508425/
+    https://electronics.stackexchange.com/questions/508425/  
+    http://educypedia.karadimov.info/library/AN-400.pdf
 
 * CD4060
     
