@@ -22,7 +22,7 @@
 
     [https://aws1.discourse-cdn.com/arduino/...](https://aws1.discourse-cdn.com/arduino/original/4X/c/f/1/cf1ee8f6dd8c20878a2f42ff9287faaab5b41004.png)
 
-* LM317
+* LM317 with protection
     
     [https://www.arrow.com/en/reference-designs/](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)
 
