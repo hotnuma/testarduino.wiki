@@ -8,7 +8,7 @@
 
 * Low frequency Pierce
     
-    [https://electronics.stackexchange.com/...)
+    [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
 
 * 32768 Hz oscillator
     
