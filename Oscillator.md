@@ -63,14 +63,6 @@ https://www.youtube.com/watch?v=BXcJxeEQo-M
     
     [https://electronics.stackexchange.com/questions/425407/cryst](https://electronics.stackexchange.com/questions/425407/crystal-compensation-for-temp-and-voltage)
 
-* Constant Temperature Circuit
-    
-    [https://circuitsarchive.org/circuits/various/constant-temper](https://circuitsarchive.org/circuits/various/constant-temperature-circuit/)
-
-* Oven Controllers
-    
-    http://techlib.com/electronics/ovenckts.htm
-
 #### Counters
 
 * Crystal/ceramic resonators oscillators + Digital clock
