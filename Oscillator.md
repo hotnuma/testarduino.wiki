@@ -6,10 +6,6 @@
     
     http://www.bowdenshobbycircuits.info/page11.htm  
 
-* Low frequency Pierce
-    
-    [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
-
 * Negative resistance oscillator
     
     [https://www.edaboard.com/threads/interesting-tcxo...](https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/)  
@@ -18,7 +14,8 @@
 * Pierce oscillator
     
     https://electronics.stackexchange.com/questions/508425/  
-    http://educypedia.karadimov.info/library/AN-400.pdf
+    http://educypedia.karadimov.info/library/AN-400.pdf  
+    [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
 
 * CD4060
     
