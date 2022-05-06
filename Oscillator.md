@@ -1,4 +1,4 @@
-**[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Counters](https://github.com/hotnuma/testarduino/wiki/Counters) | Oscillators | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
+**[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | Oscillator | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 
 #### Oven control
 
