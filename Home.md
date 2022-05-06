@@ -24,7 +24,7 @@
 
 * LM317 with protection
     
-    [https://www.arrow.com/en/reference-designs/](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)
+    [https://www.arrow.com/en/reference-designs/...](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)
 
 #### Voltage Reference
 
