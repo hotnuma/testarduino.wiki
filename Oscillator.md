@@ -5,7 +5,6 @@
 * Second time base
     
     http://www.bowdenshobbycircuits.info/page11.htm  
-    [https://www.abcelectronique.com/annuaire/montages/cache/3390](https://www.abcelectronique.com/annuaire/montages/cache/3390/sonnerie-telephonique.html)
 
 * 32768 Hz.jpg (Image JPEG, 1582 × 819 pixels) - Redimensionnée (97%)
     
