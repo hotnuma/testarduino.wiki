@@ -30,6 +30,7 @@
 
 * TL431
     
+    https://en.wikipedia.org/wiki/TL431  
     [https://upload.wikimedia.org/wikipedia/...](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)
 
 * LM4040 / TL431
