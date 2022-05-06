@@ -8,10 +8,6 @@
 
 #### Frequency
 
-* Measuring coil inductance and IF transformer resonant frequency
-    
-    https://www.youtube.com/watch?v=Ff5xOENID7w&t=495s
-
 * Frequency Measurement via Arduino Timer
     
     https://www.youtube.com/watch?v=fq4rNQ84kec
