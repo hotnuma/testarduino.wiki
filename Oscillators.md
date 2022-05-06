@@ -20,6 +20,10 @@
 
 #### 1Hz oscillators
 
+* Second time base
+    
+    [https://www.abcelectronique.com/annuaire/montages/cache/3390](https://www.abcelectronique.com/annuaire/montages/cache/3390/sonnerie-telephonique.html)
+
 * 32768 oscillator – Recherche Google
     
     [https://www.google.com/search?q=32768+oscillator&client=ubun](https://www.google.com/search?q=32768+oscillator&client=ubuntu&hs=bNd&channel=fs&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjBx5qp3rX3AhWK3YUKHQLgB_kQ_AUoAXoECAIQAw&biw=1051&bih=737&dpr=1)
