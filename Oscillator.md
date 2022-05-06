@@ -12,6 +12,7 @@
 
 * Negative resistance oscillator
     
+    https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/  
     https://www.edaboard.com/attachments/32768-hz-jpg.138311/
 
 * CD4060
