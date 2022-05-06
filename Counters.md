@@ -12,7 +12,7 @@
     
     https://www.youtube.com/watch?v=fq4rNQ84kec
 
-* Gammon Forum : Electronics : Microprocessors : Timers and counters
+* Timers and counters
     
     https://www.gammon.com.au/timers
 
