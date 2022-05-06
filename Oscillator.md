@@ -10,7 +10,7 @@
     
     [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
 
-* 32768 Hz oscillator
+* Negative resistance oscillator
     
     https://www.edaboard.com/attachments/32768-hz-jpg.138311/
 
