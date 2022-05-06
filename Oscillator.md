@@ -28,24 +28,7 @@ https://en.wikipedia.org/wiki/Colpitts_oscillator
 https://franck.aquarelles.org/?p=242  
 https://www.youtube.com/watch?v=BXcJxeEQo-M
 
-#### RC oscillators
-
-* Transistor
-    
-    https://www.youtube.com/watch?v=PRbmQckP0cc  
-    [https://www.reddit.com/r/AskElectronics/comments/pcsbek/unde](https://www.reddit.com/r/AskElectronics/comments/pcsbek/understanding_this_2_transistors_oscillator/)  
-    [https://forums.futura-sciences.com/electronique/703482-oscil](https://forums.futura-sciences.com/electronique/703482-oscillateur-a-laide-de-transistors-pnp-npn-explication.html)  
-    [https://www.circuitlab.com/circuit/3ceut7/transistor-oscilla](https://www.circuitlab.com/circuit/3ceut7/transistor-oscillator/)  
-    [https://www.homemade-circuits.com/infrared-remote-control-se](https://www.homemade-circuits.com/infrared-remote-control-security-lock/)  
-    [https://electronics.stackexchange.com/questions/261288/under](https://electronics.stackexchange.com/questions/261288/understand-2-transistors-npn-pnp-flasher-circuit-working/261407#261407)  
-    [https://electronics.stackexchange.com/questions/534768/newbi](https://electronics.stackexchange.com/questions/534768/newbie-question-about-how-a-simple-rc-transistor-oscillator-works)
-
-* OpAmp
-    
-    https://www.youtube.com/watch?v=vylLnOy6aeY  
-    https://www.youtube.com/watch?v=eAwxgJTNV4g
-
-#### TCXO / OCXO
+#### Other
 
 * PPM Clock accuracy examples
     
@@ -63,8 +46,6 @@ https://www.youtube.com/watch?v=BXcJxeEQo-M
 * Crystal compensation for temp and voltage
     
     [https://electronics.stackexchange.com/questions/425407/cryst](https://electronics.stackexchange.com/questions/425407/crystal-compensation-for-temp-and-voltage)
-
-#### Other
 
 * Build a crystal oscillator
     
