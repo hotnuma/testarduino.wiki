@@ -8,22 +8,19 @@
 
 #### Frequency
 
-* Frequency Measurement via Timer 1
+* Frequency Counter using Arduino Timers
     
+    https://www.youtube.com/watch?v=NSehw7A5bzY  
     https://www.youtube.com/watch?v=fq4rNQ84kec
 
 * Timers and counters
     
     https://www.gammon.com.au/timers
 
-* Frequency Counter using Arduino Timers
-    
-    https://www.youtube.com/watch?v=NSehw7A5bzY
-
 * GPS-based frequency counter library
     
     https://github.com/JChristensen/gpsFreq  
-    https://forum.arduino.cc/t/gps-based-frequency-counter-library/142495
+    [https://forum.arduino.cc/t/gps-based...](https://forum.arduino.cc/t/gps-based-frequency-counter-library/142495)
 
 * Frequency Meter Up to 6.5MHz
     
