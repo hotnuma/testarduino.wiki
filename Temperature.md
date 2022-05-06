@@ -41,3 +41,11 @@
 * Electronic Thermostat
     
     https://www.electronicszone.it/testing/electhermostat_en.php
+
+* Constant Temperature Circuit
+    
+    [https://circuitsarchive.org/circuits/various/constant-temper](https://circuitsarchive.org/circuits/various/constant-temperature-circuit/)
+
+* Oven Controllers
+    
+    http://techlib.com/electronics/ovenckts.htm
