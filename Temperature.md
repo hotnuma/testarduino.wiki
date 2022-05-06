@@ -8,17 +8,17 @@
 
 * Thermistor Calculator
     
-    https://www.thinksrs.com/downloads/programs/therm%20calc/ntccalibrator/ntccalculator.html
+    [https://www.thinksrs.com/downloads/...](https://www.thinksrs.com/downloads/programs/therm%20calc/ntccalibrator/ntccalculator.html)
 
 * Thermistor tutorials
     
-    https://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/  
-    https://robertvicol.com/tech/arduino-measuring-temperature-with-ntc-steinhart-hart-formula/
+    [https://www.circuitbasics.com/arduino-thermistor...](https://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/)  
+    [https://robertvicol.com/tech/arduino-measuring...](https://robertvicol.com/tech/arduino-measuring-temperature-with-ntc-steinhart-hart-formula/)
 
 * MCP9808
     
-    https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide  
-    https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide/arduino-code
+    [https://learn.adafruit.com/adafruit-mcp9808...](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide)  
+    [https://learn.adafruit.com/adafruit-mcp9808...](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide/arduino-code)
 
 #### Oven control
 
