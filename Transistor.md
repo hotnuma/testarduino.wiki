@@ -2,13 +2,6 @@
 
 #### Transistor
 
-* History
-    
-    https://en.wikipedia.org/wiki/RMA_tube_designation  
-    https://en.wikipedia.org/wiki/JEDEC  
-    https://en.wikipedia.org/wiki/BC108_family  
-    http://www.retronik.fr/
-    
 * Temp control DC fan
     
     https://www.circuitstoday.com/temperature-controlled-dc-fan  
