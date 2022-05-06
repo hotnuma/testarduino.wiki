@@ -22,10 +22,12 @@
 
 #### Colpitts oscillator
 
-https://en.wikipedia.org/wiki/Colpitts_oscillator  
-[https://www.homemade-circuits.com/lc-oscillator-circuit-how-](https://www.homemade-circuits.com/lc-oscillator-circuit-how-it-works/)  
-https://franck.aquarelles.org/?p=242  
-https://www.youtube.com/watch?v=BXcJxeEQo-M
+* Colpitts
+
+    https://en.wikipedia.org/wiki/Colpitts_oscillator  
+    [https://www.homemade-circuits.com/lc-oscillator-circuit-how-](https://www.homemade-circuits.com/lc-oscillator-circuit-how-it-works/)  
+    https://franck.aquarelles.org/?p=242  
+    https://www.youtube.com/watch?v=BXcJxeEQo-M
 
 #### Other
 
