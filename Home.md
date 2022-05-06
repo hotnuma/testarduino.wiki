@@ -32,7 +32,7 @@
     
     [https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_ba](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)
 
-* Référence de tension externe 2,50 V sur Arduino Uno avec un TL431
+* LM4040 / TL431
     
     https://tutoduino.fr/blog-tension-de-reference/
 
