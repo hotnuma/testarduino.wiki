@@ -15,6 +15,10 @@
     [https://www.edaboard.com/threads/interesting-tcxo...](https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/)  
     https://www.edaboard.com/attachments/32768-hz-jpg.138311/
 
+* Pierce oscillator
+    
+    https://electronics.stackexchange.com/questions/508425/diy-pierce-oscillator-not-working
+
 * CD4060
     
     [https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
