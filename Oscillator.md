@@ -25,7 +25,7 @@
 
 * Examples
 
-    https://www.wikiwand.com/en/Colpitts_oscillator
+    https://www.wikiwand.com/en/Colpitts_oscillator  
     https://en.wikipedia.org/wiki/Colpitts_oscillator  
     [https://www.homemade-circuits.com/lc-oscillator-circuit-how-](https://www.homemade-circuits.com/lc-oscillator-circuit-how-it-works/)  
     https://franck.aquarelles.org/?p=242  
