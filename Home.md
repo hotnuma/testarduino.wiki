@@ -55,6 +55,11 @@
     
     https://www.youtube.com/watch?v=Sus96TzvjT4
 
+* GPS
+
+    https://github.com/jumejume1/Open-smart-GT-7U-GPS  
+    https://github.com/mikalhart/TinyGPSPlus
+
 #### Misc
 
 * Overview of Crystal Oscillator Circuit Working with applications
