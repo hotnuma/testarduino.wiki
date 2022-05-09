@@ -53,9 +53,7 @@
 
 * Arduino Timers and counters
 
-    https://www.gammon.com.au/timers  
-    http://www.gammon.com.au/forum/?id=11504
-
+    https://www.gammon.com.au/timers
 
 * GPS-based frequency counter library
     
