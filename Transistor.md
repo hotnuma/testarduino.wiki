@@ -12,3 +12,7 @@
     
     https://www.youtube.com/watch?v=QjfWp3VI93w
 
+* Two Transistor Amplifier Circuit » Electronics Notes
+    
+    [https://www.electronics-notes.com/articles/analogue_circuits](https://www.electronics-notes.com/articles/analogue_circuits/transistor/amplifier-npn-pnp-two-transistor-circuit.php)
+
