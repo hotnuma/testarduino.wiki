@@ -47,6 +47,10 @@
     
     [https://www.hackster.io/mircemk/frequency-meter](https://www.hackster.io/mircemk/diy-simple-frequency-meter-up-to-6-5mhz-6b496e)
 
+* Simple Frequency Counter
+    
+    [https://simple-circuit.com/arduino-frequency-counter-project](https://simple-circuit.com/arduino-frequency-counter-project/)
+
 * Frequency and Duty Cycle Measurement
     
     [https://create.arduino.cc/projecthub/ambhatt/frequency](https://create.arduino.cc/projecthub/ambhatt/frequency-and-duty-cycle-measurement-using-arduino-1e4896)
