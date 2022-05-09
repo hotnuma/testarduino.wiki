@@ -62,14 +62,6 @@
 
 #### Misc
 
-* GPS disciplined Frequency Counter
-    
-    https://www.lloydm.net/Demos/GPS_freq_counter.html
-
-* GPS Disciplined Frequency Counter - YouTube
-    
-    https://www.youtube.com/watch?v=gelZwNwaGcY
-
 * Gammon Forum : Electronics : Microprocessors : Timers and counters
     
     http://www.gammon.com.au/forum/?id=11504
