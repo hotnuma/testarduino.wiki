@@ -83,7 +83,7 @@
     
     [https://www.distronic.fr/composants-actifs/1212-circuit-inte](https://www.distronic.fr/composants-actifs/1212-circuit-integre-dil8-sda2101.html)
 
-* PLJ-8LED (clone) frequency counter: useful - but has issues - YouTube
+* PLJ-8LED MB506
     
     https://www.youtube.com/watch?v=WWy0821JLUQ
 
