@@ -22,6 +22,28 @@
     
     [https://electronics.stackexchange.com/questions/336365/tryin](https://electronics.stackexchange.com/questions/336365/trying-to-understand-how-to-design-the-gate-of-a-frequency-counter)
 
+#### Binary counters
+
+* 74HCT4040
+    
+    https://forum.arduino.cc/t/74hct4040/244114/4
+
+* 74HC4040 12-stage ripple counter
+    
+    [https://html.alldatasheet.fr/html-pdf/15607/PHILIPS/74HC4040](https://html.alldatasheet.fr/html-pdf/15607/PHILIPS/74HC4040/499/2/74HC4040.html)
+
+* Asynchronous Counter as a Decade Counter
+    
+    https://www.electronics-tutorials.ws/counter/count_2.html
+
+* Compteur 16 bits
+    
+    [https://forums.futura-sciences.com/electronique/70942-compte](https://forums.futura-sciences.com/electronique/70942-compteur-16-bits.html)
+
+* compteur binaire 20 bits
+    
+    [https://forums.futura-sciences.com/electronique/200427-compt](https://forums.futura-sciences.com/electronique/200427-compteur-binaire-20-bits.html)
+
 #### Frequency
 
 * Frequency Counter using Arduino Timers
