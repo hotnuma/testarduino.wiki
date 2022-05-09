@@ -66,10 +66,6 @@
     
     http://www.gammon.com.au/forum/?id=11504
 
-* 74HCT4040 - Using Arduino / General Electronics - Arduino Forum
-    
-    https://forum.arduino.cc/t/74hct4040/244114/4
-
 * Circuit intégré dil8 SDA2101 - DISTRONIC SARL
     
     [https://www.distronic.fr/composants-actifs/1212-circuit-inte](https://www.distronic.fr/composants-actifs/1212-circuit-integre-dil8-sda2101.html)
@@ -81,20 +77,4 @@
 * MB501L datasheet
     
     https://datasheetspdf.com/pdf-file/530523/Fujitsu/MB501L/1
-
-* Asynchronous Counter as a Decade Counter
-    
-    https://www.electronics-tutorials.ws/counter/count_2.html
-
-* Compteur 16 bits
-    
-    [https://forums.futura-sciences.com/electronique/70942-compte](https://forums.futura-sciences.com/electronique/70942-compteur-16-bits.html)
-
-* compteur binaire 20 bits
-    
-    [https://forums.futura-sciences.com/electronique/200427-compt](https://forums.futura-sciences.com/electronique/200427-compteur-binaire-20-bits.html)
-
-* 74HC4040 datasheet(2/24 Pages) PHILIPS | 12-stage binary ripple counter
-    
-    [https://html.alldatasheet.fr/html-pdf/15607/PHILIPS/74HC4040](https://html.alldatasheet.fr/html-pdf/15607/PHILIPS/74HC4040/499/2/74HC4040.html)
 
