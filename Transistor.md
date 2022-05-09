@@ -16,3 +16,7 @@
     
     [https://www.electronics-notes.com/articles/analogue_circuits](https://www.electronics-notes.com/articles/analogue_circuits/transistor/amplifier-npn-pnp-two-transistor-circuit.php)
 
+* Two Transistor Amplifier - Envirementalb.com
+    
+    https://envirementalb.com/two-transistor-amplifier/
+
