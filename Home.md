@@ -62,10 +62,6 @@
 
 #### Misc
 
-* Overview of Crystal Oscillator Circuit Working with applications
-    
-    [https://www.elprocus.com/crystal-oscillator-circuit-and-work](https://www.elprocus.com/crystal-oscillator-circuit-and-working/)
-
 * GPS disciplined Frequency Counter
     
     https://www.lloydm.net/Demos/GPS_freq_counter.html
