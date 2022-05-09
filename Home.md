@@ -66,10 +66,6 @@
     
     http://www.gammon.com.au/forum/?id=11504
 
-* Arduino Frequency Counter | Arduino Projects - Simple Projects
-    
-    [https://simple-circuit.com/arduino-frequency-counter-project](https://simple-circuit.com/arduino-frequency-counter-project/)
-
 * 74HCT4040 - Using Arduino / General Electronics - Arduino Forum
     
     https://forum.arduino.cc/t/74hct4040/244114/4
