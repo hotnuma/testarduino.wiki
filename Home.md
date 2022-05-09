@@ -62,3 +62,18 @@
 
 #### Misc
 
+* 600px-NPN_Colpitts_oscillator_collector_coil.svg.png (Image PNG, 600 × 177 pixels)
+    
+    [https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/NP](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/NPN_Colpitts_oscillator_collector_coil.svg/600px-NPN_Colpitts_oscillator_collector_coil.svg.png)
+
+* 2n3904 colpitts 5v – Recherche Google
+    
+    [https://www.google.com/search?channel=fs&source=univ&tbm=isc](https://www.google.com/search?channel=fs&source=univ&tbm=isch&q=2n3904+colpitts+5v&client=ubuntu&fir=e9uQky-SG4HeWM%252CsOIjCPhscTAbtM%252C_%253BL69jGVbG0lbJJM%252Cbrm2bT2MG3H_KM%252C_%253BMbBEBYwU4gkaqM%252Ch8I4COztXU4PaM%252C_%253BLmQszSXMFqAwxM%252CPkE9shUn3lfJgM%252C_%253BXdrpDw8Lu08BkM%252CpHtNvtJO9ePPaM%252C_%253BglSCZWJN5kSFOM%252Cx1yklftUquIzfM%252C_%253BBlVtxJfNR3W6KM%252CsOIjCPhscTAbtM%252C_%253B2TttFEWxhnB27M%252CabIMYW8_1JjfdM%252C_%253BDILHj5SL4tO8VM%252CK0ZUMVFGn72wjM%252C_%253B8cai1Uwf6nr0dM%252CpHtNvtJO9ePPaM%252C_&usg=AI4_-kQovW-ysCUa6YKCzxpNnF-3Rxsyuw&sa=X&ved=2ahUKEwjYtNL6y9D3AhUO2xoKHUScDrMQjJkEegQIERAC)
+
+* 41J Blog » Blog Archive » NPN Common Collector, Colpitts oscillator notes
+    
+    [https://41j.com/blog/2014/12/npn-common-collector-colpitts-o](https://41j.com/blog/2014/12/npn-common-collector-colpitts-oscillator-notes/)
+
+* Colpitts Oscillator Tutorial and Colpitts Design
+    
+    [https://www.electronics-tutorials.ws/oscillator/colpitts.htm](https://www.electronics-tutorials.ws/oscillator/colpitts.html)
