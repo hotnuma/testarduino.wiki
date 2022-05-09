@@ -8,3 +8,7 @@
     
     [https://www.nutsvolts.com/magazine/article/bipolar_transisto](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_5)
 
+* Class A single transistor amp - YouTube
+    
+    https://www.youtube.com/watch?v=QjfWp3VI93w
+
