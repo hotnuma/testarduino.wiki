@@ -62,15 +62,3 @@
 
 #### Misc
 
-* Circuit intégré dil8 SDA2101 - DISTRONIC SARL
-    
-    [https://www.distronic.fr/composants-actifs/1212-circuit-inte](https://www.distronic.fr/composants-actifs/1212-circuit-integre-dil8-sda2101.html)
-
-* PLJ-8LED (clone) frequency counter: useful - but has issues - YouTube
-    
-    https://www.youtube.com/watch?v=WWy0821JLUQ
-
-* MB501L datasheet
-    
-    https://datasheetspdf.com/pdf-file/530523/Fujitsu/MB501L/1
-
