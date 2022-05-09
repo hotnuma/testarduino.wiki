@@ -62,10 +62,6 @@
 
 #### Misc
 
-* Gammon Forum : Electronics : Microprocessors : Timers and counters
-    
-    http://www.gammon.com.au/forum/?id=11504
-
 * Circuit intégré dil8 SDA2101 - DISTRONIC SARL
     
     [https://www.distronic.fr/composants-actifs/1212-circuit-inte](https://www.distronic.fr/composants-actifs/1212-circuit-integre-dil8-sda2101.html)
