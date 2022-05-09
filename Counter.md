@@ -51,9 +51,11 @@
     https://www.youtube.com/watch?v=NSehw7A5bzY  
     https://www.youtube.com/watch?v=fq4rNQ84kec
 
-* Timers and counters
-    
-    https://www.gammon.com.au/timers
+* Arduino Timers and counters
+
+    https://www.gammon.com.au/timers  
+    http://www.gammon.com.au/forum/?id=11504
+
 
 * GPS-based frequency counter library
     
