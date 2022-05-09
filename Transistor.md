@@ -4,3 +4,7 @@
     
     [https://www.electronics-notes.com/articles/analogue_circuits](https://www.electronics-notes.com/articles/analogue_circuits/transistor/circuit-types-formats.php)
 
+* Bipolar Transistor Cookbook — Part 5 | Nuts &amp; Volts Magazine
+    
+    [https://www.nutsvolts.com/magazine/article/bipolar_transisto](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_5)
+
