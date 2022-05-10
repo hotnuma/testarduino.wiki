@@ -23,6 +23,10 @@
 
 #### Colpitts oscillator
 
+* Colpitts Design
+    
+    [https://www.electronics-tutorials.ws/oscillator/colpitts.htm](https://www.electronics-tutorials.ws/oscillator/colpitts.html)
+
 * Common collector
     
     [https://41j.com/blog/2014/12/npn-common-collector-colpitts-o](https://41j.com/blog/2014/12/npn-common-collector-colpitts-oscillator-notes/)
