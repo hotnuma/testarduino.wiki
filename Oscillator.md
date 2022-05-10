@@ -23,7 +23,11 @@
 
 #### Colpitts oscillator
 
-* Examples
+* Common collector
+    
+    [https://41j.com/blog/2014/12/npn-common-collector-colpitts-o](https://41j.com/blog/2014/12/npn-common-collector-colpitts-oscillator-notes/)
+
+* Common base
 
     https://en.wikipedia.org/wiki/Colpitts_oscillator  
     [https://www.homemade-circuits.com/lc-oscillator-circuit-how-](https://www.homemade-circuits.com/lc-oscillator-circuit-how-it-works/)  
