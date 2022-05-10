@@ -59,6 +59,3 @@
 
     https://github.com/jumejume1/Open-smart-GT-7U-GPS  
     https://github.com/mikalhart/TinyGPSPlus
-
-#### Misc
-
