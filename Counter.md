@@ -76,17 +76,3 @@
 * Frequency and Duty Cycle Measurement
     
     [https://create.arduino.cc/projecthub/ambhatt/frequency](https://create.arduino.cc/projecthub/ambhatt/frequency-and-duty-cycle-measurement-using-arduino-1e4896)
-
-#### Prescalers
-
-* SDA2101
-    
-    [https://www.distronic.fr/composants-actifs/1212-circuit-inte](https://www.distronic.fr/composants-actifs/1212-circuit-integre-dil8-sda2101.html)
-
-* PLJ-8LED MB506
-    
-    https://www.youtube.com/watch?v=WWy0821JLUQ
-
-* MB501L datasheet
-    
-    https://datasheetspdf.com/pdf-file/530523/Fujitsu/MB501L/1
