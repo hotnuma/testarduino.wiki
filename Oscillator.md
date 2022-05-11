@@ -1,6 +1,6 @@
 **[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | Oscillator | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 
-#### 1Hz oscillators
+#### 32768 Hz oscillators
 
 * Negative resistance TCXO
     
