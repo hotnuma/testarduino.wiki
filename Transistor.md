@@ -6,6 +6,10 @@
     
     https://www.youtube.com/watch?v=VWY2WQcKJgk
 
+* Common Emitter Circuits
+    
+    https://www.youtube.com/watch?v=EoQiy--39sY
+
 #### Misc
 
 * Transistor Circuit Types
