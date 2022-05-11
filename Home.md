@@ -51,6 +51,10 @@
 
 #### Other
 
+* Op Amp Signal Conditioning
+    
+    https://www.youtube.com/watch?v=OlhN7ADpKds
+
 * Read/write EEPROM
     
     https://www.youtube.com/watch?v=Sus96TzvjT4
