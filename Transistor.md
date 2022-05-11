@@ -2,25 +2,37 @@
 
 #### Basics
 
-* Bias circuits and Beta dependence
+* Transistor Circuit Types
+    
+    [https://www.electronics-notes.com/articles/analogue_circuits](https://www.electronics-notes.com/articles/analogue_circuits/transistor/circuit-types-formats.php)
+
+* 114 : Types of Transistor amplifiers
+    
+    https://www.youtube.com/watch?v=zXh5gMc6kyU
+
+* 113 : Bias point and the class of amplifier operation
+    
+    https://www.youtube.com/watch?v=c6cmkm3UPUI
+
+* 185 : Bias circuits and Beta dependence
     
     https://www.youtube.com/watch?v=YQlbPGNB-ys
 
 #### Common emitter
 
-* Common Emitter Amplifier Design Tips & Shortcuts
+* 273 : Common Emitter Amplifier Design Tips & Shortcuts
     
     https://www.youtube.com/watch?v=VWY2WQcKJgk
+
+* 67 : Common Emitter Gain and Frequency Response
+    
+    https://www.youtube.com/watch?v=NizrzRKQqII
 
 * Common Emitter Circuits
     
     https://www.youtube.com/watch?v=EoQiy--39sY
 
 #### Misc
-
-* Transistor Circuit Types
-    
-    [https://www.electronics-notes.com/articles/analogue_circuits](https://www.electronics-notes.com/articles/analogue_circuits/transistor/circuit-types-formats.php)
 
 * Bipolar Transistor Cookbook
     
