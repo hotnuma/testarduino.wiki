@@ -16,6 +16,7 @@
 
 * CD4060
     
+    https://i.ibb.co/wKXc00N/32768-oscillator.png  
     http://hackersbench.com/Projects/1Hz/  
     [https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
     https://www.youtube.com/watch?v=LnpePwbIpTg  
