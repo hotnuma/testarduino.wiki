@@ -2,11 +2,6 @@
 
 #### 32768 Hz oscillators
 
-* Negative resistance TCXO
-    
-    [https://www.edaboard.com/threads/interesting-tcxo...](https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/)  
-    https://www.edaboard.com/attachments/32768-hz-jpg.138311/
-
 * Pierce oscillator
     
     http://www.bowdenshobbycircuits.info/page11.htm  
@@ -23,6 +18,11 @@
     https://electronics.stackexchange.com/questions/547694/  
     [https://www.homemade-circuits.com/how-to-understand-ic-4060-](https://www.homemade-circuits.com/how-to-understand-ic-4060-pin-outs/)  
     [https://www.electroschematics.com/1hz-generator-and-2hertz-o](https://www.electroschematics.com/1hz-generator-and-2hertz-oscillator/)
+
+* Negative resistance TCXO
+    
+    [https://www.edaboard.com/threads/interesting-tcxo...](https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/)  
+    https://www.edaboard.com/attachments/32768-hz-jpg.138311/
 
 #### Colpitts oscillator
 
