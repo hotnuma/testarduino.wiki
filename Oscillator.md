@@ -22,30 +22,6 @@
     https://www.youtube.com/watch?v=LnpePwbIpTg  
     https://electronics.stackexchange.com/questions/547694/  
 
-* Design Your Circuit. Part II – CD 4060 Timer
-    
-    [https://dmohankumar.wordpress.com/2012/05/13/design-your-cir](https://dmohankumar.wordpress.com/2012/05/13/design-your-circuit-part-ii-cd-4060-timer/)
-
-* IC 4060 Pinouts Explained
-    
-    [https://www.homemade-circuits.com/how-to-understand-ic-4060-](https://www.homemade-circuits.com/how-to-understand-ic-4060-pin-outs/)
-
-* 1 Hz Generator and 2 Hertz Oscillator Circuit
-    
-    [https://www.electroschematics.com/1hz-generator-and-2hertz-o](https://www.electroschematics.com/1hz-generator-and-2hertz-oscillator/)
-
-* Crystal and Counter for Timebase
-    
-    [https://forums.parallax.com/discussion/86457/crystal-and-cou](https://forums.parallax.com/discussion/86457/crystal-and-counter-for-timebase)
-
-* Using a 32,768kHz crystal with 4060 frequency divider
-    
-    [https://www.eevblog.com/forum/beginners/using-a-32-768khz-cr](https://www.eevblog.com/forum/beginners/using-a-32-768khz-crystal-with-4060-frequency-divider/)
-
-* Apr 3, 2008 
-    
-    [https://www.electro-tech-online.com/threads/4060-oscillator-](https://www.electro-tech-online.com/threads/4060-oscillator-problem.18706/post-298819)
-
 #### Colpitts oscillator
 
 * Colpitts Design
