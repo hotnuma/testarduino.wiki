@@ -21,6 +21,7 @@
     [https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
     https://www.youtube.com/watch?v=LnpePwbIpTg  
     https://electronics.stackexchange.com/questions/547694/  
+    [https://www.homemade-circuits.com/how-to-understand-ic-4060-](https://www.homemade-circuits.com/how-to-understand-ic-4060-pin-outs/)
 
 #### Colpitts oscillator
 
