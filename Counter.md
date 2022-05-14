@@ -46,15 +46,6 @@
 
 #### Frequency
 
-* Frequency Counter using Arduino Timers
-    
-    https://www.youtube.com/watch?v=NSehw7A5bzY  
-    https://www.youtube.com/watch?v=fq4rNQ84kec
-
-* Arduino Timers and counters
-
-    https://www.gammon.com.au/timers
-
 * GPS-based frequency counter library
     
     https://github.com/JChristensen/gpsFreq  
@@ -64,6 +55,15 @@
     
     https://www.lloydm.net/Demos/GPS_freq_counter.html  
     https://www.youtube.com/watch?v=gelZwNwaGcY
+
+* Frequency Counter using Arduino Timers
+    
+    https://www.youtube.com/watch?v=NSehw7A5bzY  
+    https://www.youtube.com/watch?v=fq4rNQ84kec
+
+* Arduino Timers and counters
+
+    https://www.gammon.com.au/timers
 
 * Frequency Meter Up to 6.5MHz
     
