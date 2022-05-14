@@ -2,13 +2,6 @@
 
 #### 32768 Hz oscillators
 
-* Pierce oscillator
-    
-    http://www.bowdenshobbycircuits.info/page11.htm  
-    https://electronics.stackexchange.com/questions/508425/  
-    http://educypedia.karadimov.info/library/AN-400.pdf  
-    [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
-
 * CD4060
     
     https://i.ibb.co/wKXc00N/32768-oscillator.png  
@@ -23,6 +16,15 @@
     
     [https://www.edaboard.com/threads/interesting-tcxo...](https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/)  
     https://www.edaboard.com/attachments/32768-hz-jpg.138311/
+
+#### Pierce oscillator
+    
+* Examples
+
+    http://www.bowdenshobbycircuits.info/page11.htm  
+    https://electronics.stackexchange.com/questions/508425/  
+    http://educypedia.karadimov.info/library/AN-400.pdf  
+    [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
 
 #### Colpitts oscillator
 
