@@ -17,14 +17,17 @@
     [https://www.edaboard.com/threads/interesting-tcxo...](https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/)  
     https://www.edaboard.com/attachments/32768-hz-jpg.138311/
 
+* Other
+    
+    http://www.bowdenshobbycircuits.info/page11.htm  
+    [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
+    
 #### Pierce oscillator
     
 * Examples
 
-    http://www.bowdenshobbycircuits.info/page11.htm  
-    https://electronics.stackexchange.com/questions/508425/  
     http://educypedia.karadimov.info/library/AN-400.pdf  
-    [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
+    https://electronics.stackexchange.com/questions/508425/  
 
 #### Colpitts oscillator
 
