@@ -24,7 +24,6 @@
 * Examples
 
     http://educypedia.karadimov.info/library/AN-400.pdf  
-    https://electronics.stackexchange.com/questions/508425/  
 
 #### Colpitts oscillator
 
