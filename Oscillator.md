@@ -40,9 +40,3 @@
     [https://www.homemade-circuits.com/lc-oscillator-circuit-how-](https://www.homemade-circuits.com/lc-oscillator-circuit-how-it-works/)  
     https://franck.aquarelles.org/?p=242  
     https://www.youtube.com/watch?v=BXcJxeEQo-M
-
-#### Other
-
-* PPM Clock accuracy examples
-    
-    https://www.best-microcontroller-projects.com/ppm.html
