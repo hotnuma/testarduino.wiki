@@ -21,10 +21,11 @@
     
 #### Pierce oscillator
     
-* Examples
+* RC Examples
 
     http://educypedia.karadimov.info/library/AN-400.pdf  
-    https://www.onsemi.com/pub/collateral/and9983-d.pdf
+    https://www.onsemi.com/pub/collateral/and9983-d.pdf  
+    https://www.changpuak.ch/electronics/RC_HCT_Generator.php
 
 #### Colpitts oscillator
 
