@@ -12,13 +12,10 @@
     [https://www.homemade-circuits.com/how-to-understand-ic-4060-](https://www.homemade-circuits.com/how-to-understand-ic-4060-pin-outs/)  
     [https://www.electroschematics.com/1hz-generator-and-2hertz-o](https://www.electroschematics.com/1hz-generator-and-2hertz-oscillator/)
 
-* Negative resistance TCXO
-    
-    [https://www.edaboard.com/threads/interesting-tcxo...](https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/)  
-    https://www.edaboard.com/attachments/32768-hz-jpg.138311/
-
 * Other
     
+    [https://www.edaboard.com/threads/interesting-tcxo...](https://www.edaboard.com/threads/interesting-tcxo-32768-hz-oscillator.367294/)  
+    https://www.edaboard.com/attachments/32768-hz-jpg.138311/  
     http://www.bowdenshobbycircuits.info/page11.htm  
     [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
     
