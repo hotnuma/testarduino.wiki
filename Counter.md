@@ -46,6 +46,11 @@
 
 #### Frequency
 
+* FreqCount Library
+    
+    https://www.pjrc.com/teensy/td_libs_FreqCount.html  
+    https://github.com/PaulStoffregen/FreqCount
+
 * GPS-based frequency counter library
     
     https://github.com/JChristensen/gpsFreq  
