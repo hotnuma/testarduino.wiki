@@ -20,14 +20,6 @@
     http://www.bowdenshobbycircuits.info/page11.htm  
     [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)
     
-#### Pierce oscillator
-    
-* RC Examples
-
-    http://educypedia.karadimov.info/library/AN-400.pdf  
-    https://www.onsemi.com/pub/collateral/and9983-d.pdf  
-    https://www.changpuak.ch/electronics/RC_HCT_Generator.php
-
 #### Colpitts oscillator
 
 * Colpitts Design
