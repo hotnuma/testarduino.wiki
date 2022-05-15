@@ -63,3 +63,25 @@
 
     https://github.com/jumejume1/Open-smart-GT-7U-GPS  
     https://github.com/mikalhart/TinyGPSPlus
+
+#### Misc
+
+* Making Arduino timing more precise
+    
+    https://lygte-info.dk/project/PrecisionTime%20UK.html
+
+* Crystal/ceramic resonators oscillators + Digital clock
+    
+    https://www.youtube.com/watch?v=qjnpK4vW_IM
+
+* Binary Counters, Delay, Telephone Ring Gen, Meter
+    
+    http://www.bowdenshobbycircuits.info/page11.htm
+
+* More Tricks with Old-School Digital Clocks | Nuts &amp; Volts Magazine
+    
+    [https://www.nutsvolts.com/magazine/article/more-tricks-with-](https://www.nutsvolts.com/magazine/article/more-tricks-with-old-school-digital-clocks)
+
+* Trying to understand how to design the gate of a frequency counter
+    
+    [https://electronics.stackexchange.com/questions/336365/tryin](https://electronics.stackexchange.com/questions/336365/trying-to-understand-how-to-design-the-gate-of-a-frequency-counter)
