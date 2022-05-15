@@ -2,11 +2,6 @@
 
 #### Frequency
 
-* FreqCount Library
-    
-    https://www.pjrc.com/teensy/td_libs_FreqCount.html  
-    https://github.com/PaulStoffregen/FreqCount
-
 * GPS-based frequency counter library
     
     https://github.com/JChristensen/gpsFreq  
@@ -17,6 +12,12 @@
     https://www.lloydm.net/Demos/GPS_freq_counter.html  
     https://www.youtube.com/watch?v=gelZwNwaGcY
 
+* FreqCount Library
+    
+    https://www.pjrc.com/teensy/td_libs_FreqCount.html  
+    https://github.com/PaulStoffregen/FreqCount  
+    [https://www.hackster.io/mircemk/frequency-meter](https://www.hackster.io/mircemk/diy-simple-frequency-meter-up-to-6-5mhz-6b496e)
+
 * Frequency Counter using Arduino Timers
     
     https://www.youtube.com/watch?v=NSehw7A5bzY  
@@ -25,10 +26,6 @@
 * Arduino Timers and counters
 
     https://www.gammon.com.au/timers
-
-* Frequency Meter Up to 6.5MHz
-    
-    [https://www.hackster.io/mircemk/frequency-meter](https://www.hackster.io/mircemk/diy-simple-frequency-meter-up-to-6-5mhz-6b496e)
 
 * Simple Frequency Counter
     
