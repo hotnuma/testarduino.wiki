@@ -74,10 +74,6 @@
     
     https://www.youtube.com/watch?v=qjnpK4vW_IM
 
-* Binary Counters, Delay, Telephone Ring Gen, Meter
-    
-    http://www.bowdenshobbycircuits.info/page11.htm
-
 * More Tricks with Old-School Digital Clocks | Nuts &amp; Volts Magazine
     
     [https://www.nutsvolts.com/magazine/article/more-tricks-with-](https://www.nutsvolts.com/magazine/article/more-tricks-with-old-school-digital-clocks)
