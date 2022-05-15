@@ -66,7 +66,7 @@
 
 #### Misc
 
-* Making Arduino timing more precise
+* PrecisionTime RTC
     
     https://lygte-info.dk/project/PrecisionTime%20UK.html
 
