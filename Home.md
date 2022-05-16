@@ -76,6 +76,14 @@
     
     https://lygte-info.dk/project/PrecisionTime%20UK.html
 
+* Compteur 16 bits
+    
+    [https://forums.futura-sciences.com/electronique/70942-compte](https://forums.futura-sciences.com/electronique/70942-compteur-16-bits.html)
+
+* compteur binaire 20 bits
+    
+    [https://forums.futura-sciences.com/electronique/200427-compt](https://forums.futura-sciences.com/electronique/200427-compteur-binaire-20-bits.html)
+
 * Crystal/ceramic resonators oscillators + Digital clock
     
     https://www.youtube.com/watch?v=qjnpK4vW_IM
