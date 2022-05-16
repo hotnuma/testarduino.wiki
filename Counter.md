@@ -12,6 +12,10 @@
     https://www.lloydm.net/Demos/GPS_freq_counter.html  
     https://www.youtube.com/watch?v=gelZwNwaGcY
 
+* Using a GPS module as variable frequency reference standard
+    
+    https://www.youtube.com/watch?v=M6SmdqMA-Dg
+
 * FreqCount Library
     
     https://www.pjrc.com/teensy/td_libs_FreqCount.html  
