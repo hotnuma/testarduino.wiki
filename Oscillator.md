@@ -22,6 +22,10 @@
     
 #### Colpitts oscillator
 
+* Buffered oscillator
+    
+    https://www.youtube.com/watch?v=blalAktxFoI
+
 * Colpitts Design
     
     [https://www.electronics-tutorials.ws/oscillator/colpitts.htm](https://www.electronics-tutorials.ws/oscillator/colpitts.html)
