@@ -63,35 +63,3 @@
 
     https://github.com/jumejume1/Open-smart-GT-7U-GPS  
     https://github.com/mikalhart/TinyGPSPlus
-
-#### Misc
-
-* Pierce Oscillator RC Examples
-
-    http://educypedia.karadimov.info/library/AN-400.pdf  
-    https://www.onsemi.com/pub/collateral/and9983-d.pdf  
-    https://www.changpuak.ch/electronics/RC_HCT_Generator.php
-
-* PrecisionTime RTC
-    
-    https://lygte-info.dk/project/PrecisionTime%20UK.html
-
-* Compteur 16 bits
-    
-    [https://forums.futura-sciences.com/electronique/70942-compte](https://forums.futura-sciences.com/electronique/70942-compteur-16-bits.html)
-
-* compteur binaire 20 bits
-    
-    [https://forums.futura-sciences.com/electronique/200427-compt](https://forums.futura-sciences.com/electronique/200427-compteur-binaire-20-bits.html)
-
-* Crystal/ceramic resonators oscillators + Digital clock
-    
-    https://www.youtube.com/watch?v=qjnpK4vW_IM
-
-* More Tricks with Old-School Digital Clocks | Nuts &amp; Volts Magazine
-    
-    [https://www.nutsvolts.com/magazine/article/more-tricks-with-](https://www.nutsvolts.com/magazine/article/more-tricks-with-old-school-digital-clocks)
-
-* Trying to understand how to design the gate of a frequency counter
-    
-    [https://electronics.stackexchange.com/questions/336365/tryin](https://electronics.stackexchange.com/questions/336365/trying-to-understand-how-to-design-the-gate-of-a-frequency-counter)
