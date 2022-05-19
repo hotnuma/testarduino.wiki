@@ -25,7 +25,8 @@
 
 * Common emitter
     
-    https://www.youtube.com/watch?v=Em4a9pKRb2g
+    https://www.youtube.com/watch?v=Em4a9pKRb2g  
+    https://www.youtube.com/watch?v=BXcJxeEQo-M
 
 * Common collector
     
@@ -36,4 +37,3 @@
     https://en.wikipedia.org/wiki/Colpitts_oscillator  
     [https://www.homemade-circuits.com/lc-oscillator-circuit-how-](https://www.homemade-circuits.com/lc-oscillator-circuit-how-it-works/)  
     https://franck.aquarelles.org/?p=242  
-    https://www.youtube.com/watch?v=BXcJxeEQo-M
