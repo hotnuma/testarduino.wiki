@@ -15,10 +15,6 @@
 
 #### Colpitts oscillator
 
-* Buffered oscillator
-    
-    https://www.youtube.com/watch?v=blalAktxFoI
-
 * Colpitts Design
     
     [https://www.electronics-tutorials.ws/oscillator/colpitts.htm](https://www.electronics-tutorials.ws/oscillator/colpitts.html)
@@ -30,7 +26,8 @@
 
 * Common collector
     
-    [https://41j.com/blog/2014/12/npn-common-collector-colpitts-o](https://41j.com/blog/2014/12/npn-common-collector-colpitts-oscillator-notes/)
+    [https://41j.com/blog/2014/12/npn-common-collector-colpitts-o](https://41j.com/blog/2014/12/npn-common-collector-colpitts-oscillator-notes/)  
+    https://www.youtube.com/watch?v=blalAktxFoI
 
 * Common base
 
