@@ -13,6 +13,12 @@
     [https://www.homemade-circuits.com/how-to-understand-ic-4060-](https://www.homemade-circuits.com/how-to-understand-ic-4060-pin-outs/)  
     [https://www.electroschematics.com/1hz-generator-and-2hertz-o](https://www.electroschematics.com/1hz-generator-and-2hertz-oscillator/)
 
+#### Pierce oscillator
+
+* 74HC04
+    
+    https://www.youtube.com/watch?v=tb1-EF_F2Rk
+
 #### Colpitts oscillator
 
 * Colpitts Design
