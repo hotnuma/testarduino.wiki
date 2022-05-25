@@ -27,7 +27,8 @@
 * Common collector
     
     [https://41j.com/blog/2014/12/npn-common-collector-colpitts-o](https://41j.com/blog/2014/12/npn-common-collector-colpitts-oscillator-notes/)  
-    https://www.youtube.com/watch?v=blalAktxFoI
+    https://www.youtube.com/watch?v=blalAktxFoI  
+    https://www.youtube.com/watch?v=r2FoDw_h5RU
 
 * Common base
 
