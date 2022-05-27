@@ -51,6 +51,14 @@
 
 #### Other
 
+* Installing Libraries
+    
+    [https://docs.arduino.cc/software/ide-v1/tutorials/installing](https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries)
+
+* Adding Library In Arduino IDE
+    
+    [https://create.arduino.cc/projecthub/akshayjoseph666/adding-](https://create.arduino.cc/projecthub/akshayjoseph666/adding-library-in-arduino-ide-7deb01)
+
 * Op Amp Signal Conditioning
     
     https://www.youtube.com/watch?v=OlhN7ADpKds
