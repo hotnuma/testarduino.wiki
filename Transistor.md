@@ -18,6 +18,36 @@
     
     https://www.youtube.com/watch?v=YQlbPGNB-ys
 
+#### Biasing
+
+* Transistor Biasing and the Biasing of Transistors
+    
+    [https://www.electronics-tutorials.ws/amplifier/transistor-bi](https://www.electronics-tutorials.ws/amplifier/transistor-biasing.html)
+
+* collector-base feedback - Recherche Google
+    
+    [https://www.google.com/search?channel=fs&client=ubuntu&q=col](https://www.google.com/search?channel=fs&client=ubuntu&q=collector-base+feedback)
+
+* Polarisation du transistor bipolaire. - YouTube
+    
+    https://www.youtube.com/watch?v=Fg6v6M0Ne8M
+
+* Électronique/Polarisation des transistors BJT et FET — Wikilivres
+    
+    [https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation](https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation_des_transistors_BJT_et_FET)
+
+* #113: Basics of Transistor bias point and the class of amplifier operation - YouTube
+    
+    https://www.youtube.com/watch?v=c6cmkm3UPUI
+
+* #273: Common Emitter Amplifier Design Tips &amp; Shortcuts - YouTube
+    
+    https://www.youtube.com/watch?v=VWY2WQcKJgk&t=252s
+
+* transistor biasing - YouTube
+    
+    [https://www.youtube.com/results?search_query=transistor+bias](https://www.youtube.com/results?search_query=transistor+biasing)
+
 #### Common emitter
 
 * 273 : Common Emitter Amplifier Design Tips & Shortcuts
