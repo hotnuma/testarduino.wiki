@@ -13,13 +13,20 @@
     [https://www.homemade-circuits.com/how-to-understand-ic-4060-](https://www.homemade-circuits.com/how-to-understand-ic-4060-pin-outs/)  
     [https://www.electroschematics.com/1hz-generator-and-2hertz-o](https://www.electroschematics.com/1hz-generator-and-2hertz-oscillator/)
 
-#### Pierce oscillator
+#### Pierce
 
 * 74HC04
     
     https://www.youtube.com/watch?v=tb1-EF_F2Rk
 
-#### Colpitts oscillator
+#### Hartley
+    
+* Examples
+    
+    [https://wiki.analog.com/university/courses/electronics/comms](https://wiki.analog.com/university/courses/electronics/comms-lab-hartley-osc?rev=1553685232)  
+    https://learnabout-electronics.org/Oscillators/osc21.php  
+
+#### Colpitts
 
 * Colpitts Design
     
