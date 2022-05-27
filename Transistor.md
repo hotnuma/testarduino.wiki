@@ -20,6 +20,10 @@
 
 #### Biasing
 
+* Common emitter
+    
+    https://electronics.stackexchange.com/questions/429900/
+
 * Transistor Biasing and the Biasing of Transistors
     
     [https://www.electronics-tutorials.ws/amplifier/transistor-bi](https://www.electronics-tutorials.ws/amplifier/transistor-biasing.html)
