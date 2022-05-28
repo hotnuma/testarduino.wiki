@@ -63,6 +63,10 @@
     
     https://www.youtube.com/watch?v=OlhN7ADpKds
 
+* arduino registers - YouTube
+    
+    [https://www.youtube.com/results?search_query=arduino+registe](https://www.youtube.com/results?search_query=arduino+registers)
+
 * Read/write EEPROM
     
     https://www.youtube.com/watch?v=Sus96TzvjT4
