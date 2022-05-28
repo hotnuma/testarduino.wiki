@@ -6,6 +6,14 @@
     
     https://www.arduino.cc/en/Guide/Linux
 
+* Installing Libraries
+    
+    [https://docs.arduino.cc/software/ide-v1/tutorials/installing](https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries)
+
+* Adding Library In Arduino IDE
+    
+    [https://create.arduino.cc/projecthub/akshayjoseph666/adding-](https://create.arduino.cc/projecthub/akshayjoseph666/adding-library-in-arduino-ide-7deb01)
+
 * Uno Rev 3
     
     [https://forums.futura-sciences.com/pinout](https://forums.futura-sciences.com/attachments/electronique/385612d1553182399-utilisation-spi-arduino-controler-un-generateur-arduino-pin.png)  
@@ -51,25 +59,17 @@
 
 #### Other
 
-* Installing Libraries
-    
-    [https://docs.arduino.cc/software/ide-v1/tutorials/installing](https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries)
-
-* Adding Library In Arduino IDE
-    
-    [https://create.arduino.cc/projecthub/akshayjoseph666/adding-](https://create.arduino.cc/projecthub/akshayjoseph666/adding-library-in-arduino-ide-7deb01)
-
-* Op Amp Signal Conditioning
-    
-    https://www.youtube.com/watch?v=OlhN7ADpKds
-
-* arduino registers - YouTube
+* Arduino registers
     
     [https://www.youtube.com/results?search_query=arduino+registe](https://www.youtube.com/results?search_query=arduino+registers)
 
 * Read/write EEPROM
     
     https://www.youtube.com/watch?v=Sus96TzvjT4
+
+* Op Amp Signal Conditioning
+    
+    https://www.youtube.com/watch?v=OlhN7ADpKds
 
 * GPS
 
