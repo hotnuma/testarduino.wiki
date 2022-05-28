@@ -2,7 +2,7 @@
 
 #### 32768 Hz oscillators
 
-* CD4060
+* CD4060 examples
     
     https://www.onsemi.com/pdf/datasheet/cd4060bc-d.pdf  
     http://hackersbench.com/Projects/1Hz/  
