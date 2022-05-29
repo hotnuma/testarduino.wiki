@@ -36,14 +36,6 @@
     
     [https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation](https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation_des_transistors_BJT_et_FET)
 
-* #113: Basics of Transistor bias point and the class of amplifier operation - YouTube
-    
-    https://www.youtube.com/watch?v=c6cmkm3UPUI
-
-* #273: Common Emitter Amplifier Design Tips &amp; Shortcuts - YouTube
-    
-    https://www.youtube.com/watch?v=VWY2WQcKJgk&t=252s
-
 #### Common emitter
 
 * 273 : Common Emitter Amplifier Design Tips & Shortcuts
