@@ -2,6 +2,20 @@
 
 #### Reference docs
 
+* Uno Rev 3
+    
+    [https://forums.futura-sciences.com/pinout](https://forums.futura-sciences.com/attachments/electronique/385612d1553182399-utilisation-spi-arduino-controler-un-generateur-arduino-pin.png)  
+    [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf)
+
+* Pro Mini
+    
+    [https://adduino.com/pinout](https://adduino.com/wp-content/uploads/2020/12/arduino-pro-mini-pinout-pins-atmega328p-complete-pin-diagram-1024x470.png)  
+    [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino-Pro-Mini-schematic.pdf)
+
+* 20 MHz bootloader
+    
+    https://forum.arduino.cc/t/atmega328p-16mhz-or-20mhz/996802
+
 * Install Arduino IDE
     
     https://www.arduino.cc/en/Guide/Linux
@@ -13,16 +27,6 @@
 * Adding Library In Arduino IDE
     
     [https://create.arduino.cc/projecthub/akshayjoseph666/adding-](https://create.arduino.cc/projecthub/akshayjoseph666/adding-library-in-arduino-ide-7deb01)
-
-* Uno Rev 3
-    
-    [https://forums.futura-sciences.com/pinout](https://forums.futura-sciences.com/attachments/electronique/385612d1553182399-utilisation-spi-arduino-controler-un-generateur-arduino-pin.png)  
-    [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf)
-
-* Pro Mini
-    
-    [https://adduino.com/pinout](https://adduino.com/wp-content/uploads/2020/12/arduino-pro-mini-pinout-pins-atmega328p-complete-pin-diagram-1024x470.png)  
-    [https://www.arduino.cc/schematic](https://www.arduino.cc/en/uploads/Main/Arduino-Pro-Mini-schematic.pdf)
 
 #### Power supply
 
