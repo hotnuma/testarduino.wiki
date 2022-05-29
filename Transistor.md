@@ -10,6 +10,8 @@
     
     https://www.youtube.com/watch?v=zXh5gMc6kyU
 
+#### Biasing
+
 * 113 : Bias point and the class of amplifier operation
     
     https://www.youtube.com/watch?v=c6cmkm3UPUI
@@ -17,12 +19,6 @@
 * 185 : Bias circuits and Beta dependence
     
     https://www.youtube.com/watch?v=YQlbPGNB-ys
-
-#### Biasing
-
-* Common emitter
-    
-    https://electronics.stackexchange.com/questions/429900/
 
 * Transistor Biasing and the Biasing of Transistors
     
@@ -48,10 +44,6 @@
     
     https://www.youtube.com/watch?v=VWY2WQcKJgk&t=252s
 
-* transistor biasing - YouTube
-    
-    [https://www.youtube.com/results?search_query=transistor+bias](https://www.youtube.com/results?search_query=transistor+biasing)
-
 #### Common emitter
 
 * 273 : Common Emitter Amplifier Design Tips & Shortcuts
@@ -65,6 +57,10 @@
 * Common Emitter Circuits
     
     https://www.youtube.com/watch?v=EoQiy--39sY
+
+* Common emitter
+    
+    https://electronics.stackexchange.com/questions/429900/
 
 #### Misc
 
