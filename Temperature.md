@@ -10,6 +10,7 @@ https://www.candlepowerforums.com/threads/super-glue-as-thermal-expoxy.44209/pos
     Pure Copper : 401  
     Aluminium : 237  
     Thermal grease : 0.4 - 3.0  
+    ARCTIC MX-4 : 8.5
     Thermal tape : 0.60  
     Superglue Loctite 382 : 0.11
 
