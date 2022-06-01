@@ -1,5 +1,20 @@
 **[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | [Oscillator](https://github.com/hotnuma/testarduino/wiki/Oscillator) | Temperature | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 
+#### Thermal Conductivities
+
+https://en.wikipedia.org/wiki/List_of_thermal_conductivities
+
+* Conductors
+    
+    Pure Copper                 401
+    Aluminium                   237
+
+* Insulators
+    
+    Polyurethane foam           0.03  
+    Expanded polystyrene        0.033–0.046  
+    Fiberglass or foam-glass    0.045  
+
 #### Temperature
     
 * Steinhart–Hart equation
