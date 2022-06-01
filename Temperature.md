@@ -4,12 +4,12 @@
 
 https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
-* Conductors
+* Conductors (W·m−1·K−1)
     
-    Pure Copper                 401
+    Pure Copper                 401  
     Aluminium                   237
 
-* Insulators
+* Insulators (W·m−1·K−1)
     
     Polyurethane foam           0.03  
     Expanded polystyrene        0.033–0.046  
