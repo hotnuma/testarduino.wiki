@@ -10,7 +10,7 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
     Pure Copper : 401  
     Aluminium : 237  
     Thermal grease : 0.4 - 3.0  
-    Arctic MX-4 : 8.5
+    Arctic MX-4 : 8.5  
     Thermal tape : 0.60  
     Superglue Loctite 382 : 0.11
 
