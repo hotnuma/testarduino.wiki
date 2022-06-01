@@ -7,7 +7,7 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 * Conductors (W·m−1·K−1)
     
     Pure Copper : 401  
-    Aluminium : 237
+    Aluminium : 237  
     Thermal grease : 0.4 - 3.0  
     Thermal tape : 0.60  
 
