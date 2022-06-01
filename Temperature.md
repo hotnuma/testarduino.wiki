@@ -12,14 +12,14 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
     Thermal grease : 0.4 - 3.0  
     Arctic MX-4 : 8.5  
     Thermal tape : 0.60  
-    Superglue Loctite 382 : 0.11
+    Superglue Loctite 382 : 0.11  
 
 * Insulators (W·m−1·K−1)
     
-    Air : 0.025-0.031  
-    Polyurethane foam : 0.03  
-    Expanded polystyrene : 0.033–0.046  
     Fiberglass or foam-glass : 0.045  
+    Expanded polystyrene : 0.033–0.046  
+    Polyurethane foam : 0.03  
+    Air : 0.025-0.031  
 
 #### Temperature
     
