@@ -13,6 +13,7 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
     Thermal grease : 0.4 - 3.0  
     Thermal tape : 0.60  
     Silicone rubber : 0.2-0.4  
+    Epoxy : 0.14-0.25  
     Superglue Loctite 382 : 0.11  
 
 * Insulators (W·m−1·K−1)
