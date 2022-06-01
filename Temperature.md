@@ -2,7 +2,8 @@
 
 #### Thermal Conductivities
 
-https://en.wikipedia.org/wiki/List_of_thermal_conductivities
+https://en.wikipedia.org/wiki/List_of_thermal_conductivities  
+https://www.candlepowerforums.com/threads/super-glue-as-thermal-expoxy.44209/post-485021  
 
 * Conductors (W·m−1·K−1)
     
