@@ -28,7 +28,9 @@
     
     [https://create.arduino.cc/projecthub/akshayjoseph666/adding-](https://create.arduino.cc/projecthub/akshayjoseph666/adding-library-in-arduino-ide-7deb01)
 
-#### Power supply
+#### Power supply & references
+
+https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 
 * Typical 7805
 
@@ -37,8 +39,6 @@
 * LM317 with protection
     
     [https://www.arrow.com/en/reference-designs/...](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)
-
-#### Voltage Reference
 
 * TL431
     
