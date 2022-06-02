@@ -49,16 +49,6 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
     
     https://tutoduino.fr/blog-tension-de-reference/
 
-#### OP Amp
-
-* Circuits basics
-
-    https://www.youtube.com/watch?v=K03Rom3Cs28
-
-* Signal Conditioning
-    
-    https://www.youtube.com/watch?v=OlhN7ADpKds
-
 #### Analog reading
     
 * analogReference
@@ -70,6 +60,16 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
     [https://maker.pro/arduino/tutorial/...](https://maker.pro/arduino/tutorial/how-to-clean-up-noisy-sensor-data-with-a-moving-average-filter)  
     [https://docs.arduino.cc/built-in-examples/...](https://docs.arduino.cc/built-in-examples/analog/Smoothing)  
     [https://www.megunolink.com/articles/...](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/)  
+
+#### OP Amp
+
+* Circuits basics
+
+    https://www.youtube.com/watch?v=K03Rom3Cs28
+
+* Signal Conditioning
+    
+    https://www.youtube.com/watch?v=OlhN7ADpKds
 
 #### Other
 
