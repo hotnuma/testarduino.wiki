@@ -43,9 +43,9 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
 * Accuracy
 
-LM35
-MCP9808 0.25°C
-TMP117 0.1°C
+LM35 0.5°C  
+MCP9808 0.25°C  
+TMP117 0.1°C  
 
 * MCP9808
     
