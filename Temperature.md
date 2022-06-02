@@ -45,6 +45,7 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
 LM35
 MCP9808 0.25°C
+TMP117 0.1°C
 
 * MCP9808
     
