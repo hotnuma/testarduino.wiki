@@ -49,6 +49,16 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
     
     https://tutoduino.fr/blog-tension-de-reference/
 
+#### OP Amp
+
+* Circuits basics
+
+    https://www.youtube.com/watch?v=K03Rom3Cs28
+
+* Signal Conditioning
+    
+    https://www.youtube.com/watch?v=OlhN7ADpKds
+
 #### Analog reading
     
 * analogReference
@@ -70,10 +80,6 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 * Read/write EEPROM
     
     https://www.youtube.com/watch?v=Sus96TzvjT4
-
-* Op Amp Signal Conditioning
-    
-    https://www.youtube.com/watch?v=OlhN7ADpKds
 
 * GPS
 
