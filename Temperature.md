@@ -41,6 +41,11 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
 #### Sensors
 
+* Accuracy
+
+LM35
+MCP9808 0.25°C
+
 * MCP9808
     
     [https://learn.adafruit.com/adafruit-mcp9808...](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide)  
