@@ -55,10 +55,6 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
     http://romanblack.com/xoven.htm  
     [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)
 
-* Electronic Thermostat
-    
-    https://www.electronicszone.it/testing/electhermostat_en.php
-
 * Oven Controllers
     
     http://techlib.com/electronics/ovenckts.htm
