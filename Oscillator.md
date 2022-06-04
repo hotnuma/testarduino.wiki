@@ -1,5 +1,9 @@
 **[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | Oscillator | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 
+* PPM Clock accuracy examples
+    
+    https://www.best-microcontroller-projects.com/ppm.html
+
 #### 32768 Hz oscillators
 
 * CD4060 examples
