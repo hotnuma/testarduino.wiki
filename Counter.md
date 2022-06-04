@@ -4,7 +4,7 @@
 
 * CPU / counters
 
-    https://forum.arduino.cc/t/best-microcontroller-for-frequency-counter-up-to-30mhz/623439  
+    [https://forum.arduino.cc/t/best-microcontroller...](https://forum.arduino.cc/t/best-microcontroller-for-frequency-counter-up-to-30mhz/623439)  
     https://forum.arduino.cc/t/faster-frequency-measurement/210735  
     https://forum.arduino.cc/t/74hct4040/244114
 
