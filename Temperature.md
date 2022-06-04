@@ -62,7 +62,8 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 * Simple OCXOs
     
     http://romanblack.com/xoven.htm  
-    [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)
+    [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)  
+    https://www.qsl.net/dl4yhf/dcf77_osc/index.html  
 
 * Oven Controllers
     
