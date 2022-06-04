@@ -51,9 +51,15 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 
 #### Analog reading
     
-* analogReference
-    
-    [https://www.arduino.cc/reference/...](https://www.arduino.cc/reference/en/language/functions/analog-io/analogreference/)
+* Advance Arduino ADC
+
+    [https://www.arduino.cc/reference/...](https://www.arduino.cc/reference/en/language/functions/analog-io/analogreference/)  
+    https://skillbank.co.uk/arduino/measure.htm  
+    https://skillbank.co.uk/arduino/adc.htm  
+    https://www.gammon.com.au/adc  
+    https://www.youtube.com/watch?v=xI_qU2auVx8  
+    https://github.com/SensorsIot/ADC_Test/blob/master/ADC_Test.ino  
+    [http://riton-duino.blogspot.com/2018/11/arduino-les-performa](http://riton-duino.blogspot.com/2018/11/arduino-les-performances-de-ladc.html)
 
 * Moving average filter
     
