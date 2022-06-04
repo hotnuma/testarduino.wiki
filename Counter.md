@@ -8,13 +8,10 @@
     https://forum.arduino.cc/t/faster-frequency-measurement/210735  
     https://forum.arduino.cc/t/74hct4040/244114
 
-* GPS-based frequency counter library
+* GPS-based frequency counter
     
     https://github.com/JChristensen/gpsFreq  
-    [https://forum.arduino.cc/t/gps-based...](https://forum.arduino.cc/t/gps-based-frequency-counter-library/142495)
-
-* GPS disciplined Frequency Counter
-    
+    [https://forum.arduino.cc/t/gps-based...](https://forum.arduino.cc/t/gps-based-frequency-counter-library/142495)  
     https://www.lloydm.net/Demos/GPS_freq_counter.html  
     https://www.youtube.com/watch?v=gelZwNwaGcY
 
