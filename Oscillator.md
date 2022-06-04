@@ -4,6 +4,10 @@
     
     https://www.best-microcontroller-projects.com/ppm.html
 
+* PrecisionTime RTC
+    
+    https://lygte-info.dk/project/PrecisionTime%20UK.html
+
 #### 32768 Hz oscillators
 
 * CD4060 examples
