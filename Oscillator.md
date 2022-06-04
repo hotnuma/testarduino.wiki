@@ -23,23 +23,11 @@
     
     https://www.youtube.com/watch?v=tb1-EF_F2Rk
 
-#### Hartley
-    
-* Examples
-    
-    [https://wiki.analog.com/university/courses/electronics/comms](https://wiki.analog.com/university/courses/electronics/comms-lab-hartley-osc?rev=1553685232)  
-    https://learnabout-electronics.org/Oscillators/osc21.php  
-
 #### Colpitts
 
 * Colpitts Design
     
     [https://www.electronics-tutorials.ws/oscillator/colpitts.htm](https://www.electronics-tutorials.ws/oscillator/colpitts.html)
-
-* Common emitter
-    
-    https://www.youtube.com/watch?v=Em4a9pKRb2g  
-    https://www.youtube.com/watch?v=BXcJxeEQo-M
 
 * Common collector
     
@@ -47,11 +35,23 @@
     https://www.youtube.com/watch?v=blalAktxFoI  
     https://www.youtube.com/watch?v=r2FoDw_h5RU
 
+* Common emitter
+    
+    https://www.youtube.com/watch?v=Em4a9pKRb2g  
+    https://www.youtube.com/watch?v=BXcJxeEQo-M
+
 * Common base
 
     https://en.wikipedia.org/wiki/Colpitts_oscillator  
     [https://www.homemade-circuits.com/lc-oscillator-circuit-how-](https://www.homemade-circuits.com/lc-oscillator-circuit-how-it-works/)  
     https://franck.aquarelles.org/?p=242  
+
+#### Hartley
+    
+* Examples
+    
+    [https://wiki.analog.com/university/courses/electronics/comms](https://wiki.analog.com/university/courses/electronics/comms-lab-hartley-osc?rev=1553685232)  
+    https://learnabout-electronics.org/Oscillators/osc21.php  
 
 #### Other
     
