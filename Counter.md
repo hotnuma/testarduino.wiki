@@ -19,27 +19,18 @@
     
     https://www.youtube.com/watch?v=M6SmdqMA-Dg
 
-* FreqCount Library
-    
-    https://www.pjrc.com/teensy/td_libs_FreqCount.html  
-    https://github.com/PaulStoffregen/FreqCount  
-    [https://www.hackster.io/mircemk/frequency-meter](https://www.hackster.io/mircemk/diy-simple-frequency-meter-up-to-6-5mhz-6b496e)
+* Arduino Timers and counters
 
-* Frequency Counter using Arduino Timers
-    
+    https://www.gammon.com.au/timers  
     https://www.youtube.com/watch?v=NSehw7A5bzY  
     https://www.youtube.com/watch?v=fq4rNQ84kec
 
-* Arduino Timers and counters
-
-    https://www.gammon.com.au/timers
-
 * Simple Frequency Counter
     
-    [https://simple-circuit.com/arduino-frequency-counter-project](https://simple-circuit.com/arduino-frequency-counter-project/)
-
-* Frequency and Duty Cycle Measurement
-    
+    https://www.pjrc.com/teensy/td_libs_FreqCount.html  
+    https://github.com/PaulStoffregen/FreqCount  
+    [https://www.hackster.io/mircemk/frequency-meter](https://www.hackster.io/mircemk/diy-simple-frequency-meter-up-to-6-5mhz-6b496e)  
+    [https://simple-circuit.com/arduino-frequency-counter-project](https://simple-circuit.com/arduino-frequency-counter-project/)  
     [https://create.arduino.cc/projecthub/ambhatt/frequency](https://create.arduino.cc/projecthub/ambhatt/frequency-and-duty-cycle-measurement-using-arduino-1e4896)
 
 #### Binary counters
