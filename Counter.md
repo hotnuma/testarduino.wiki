@@ -25,20 +25,6 @@
     https://www.youtube.com/watch?v=NSehw7A5bzY  
     https://www.youtube.com/watch?v=fq4rNQ84kec
 
-#### Binary counters
-
-* 74HCT4040
-    
-    https://forum.arduino.cc/t/74hct4040/244114/4
-
-* 74HC4040 12-stage ripple counter
-    
-    [https://html.alldatasheet.fr/html-pdf/15607/PHILIPS/74HC4040](https://html.alldatasheet.fr/html-pdf/15607/PHILIPS/74HC4040/499/2/74HC4040.html)
-
-* Asynchronous Counter as a Decade Counter
-    
-    https://www.electronics-tutorials.ws/counter/count_2.html
-
 #### Input Stage
 
 * TTL Signal Conditioning
