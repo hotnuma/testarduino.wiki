@@ -10,6 +10,10 @@
 
 #### 32768 Hz oscillators
 
+* Transistor
+    
+    https://atomsoft.wordpress.com/2010/08/17/32khz-oscillator-reference-signal/
+
 * CD4060 examples
     
     https://www.onsemi.com/pdf/datasheet/cd4060bc-d.pdf  
