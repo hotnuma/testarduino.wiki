@@ -12,7 +12,8 @@
 
 * Transistor
     
-    https://atomsoft.wordpress.com/2010/08/17/32khz-oscillator-reference-signal/
+    https://atomsoft.wordpress.com/2010/08/17/32khz-oscillator-reference-signal/  
+    [https://softsolder.com/2017/04/07/colpitts-oscillator-at-32-](https://softsolder.com/2017/04/07/colpitts-oscillator-at-32-768-khz/)  
 
 * CD4060 examples
     
