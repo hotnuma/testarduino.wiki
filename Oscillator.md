@@ -15,6 +15,8 @@
     http://educypedia.karadimov.info/library/AN-400.pdf  
     https://atomsoft.wordpress.com/2010/08/17/32khz-oscillator-reference-signal/  
     [https://softsolder.com/2017/04/07/colpitts-oscillator-at-32-](https://softsolder.com/2017/04/07/colpitts-oscillator-at-32-768-khz/)  
+    https://www.zl2pd.com/xtalRefOsc.html  
+    https://www.zl2pd.com/img/xtalRefOsc/xro_Figure4.gif
 
 * CD4060 examples
     
