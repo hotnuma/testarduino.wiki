@@ -28,6 +28,11 @@
     
     [https://create.arduino.cc/projecthub/akshayjoseph666/adding-](https://create.arduino.cc/projecthub/akshayjoseph666/adding-library-in-arduino-ide-7deb01)
 
+#### Prototyping
+    
+    [https://hackaday.com/2016/05/04/...](https://hackaday.com/2016/05/04/getting-ugly-dead-bugs-and-going-to-manhattan/)  
+    https://forums.parallax.com/discussion/163128/  
+
 #### Power supply & references
 
 https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
