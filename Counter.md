@@ -2,6 +2,12 @@
 
 #### Frequency
 
+* Arduino Timers and counters
+
+    https://www.gammon.com.au/timers  
+    https://www.youtube.com/watch?v=NSehw7A5bzY  
+    https://www.youtube.com/watch?v=fq4rNQ84kec
+
 * CPU / counters
 
     [https://forum.arduino.cc/t/best-microcontroller...](https://forum.arduino.cc/t/best-microcontroller-for-frequency-counter-up-to-30mhz/623439)  
@@ -17,12 +23,6 @@
     [https://forum.arduino.cc/t/gps-based...](https://forum.arduino.cc/t/gps-based-frequency-counter-library/142495)  
     https://www.lloydm.net/Demos/GPS_freq_counter.html  
     https://www.youtube.com/watch?v=gelZwNwaGcY
-
-* Arduino Timers and counters
-
-    https://www.gammon.com.au/timers  
-    https://www.youtube.com/watch?v=NSehw7A5bzY  
-    https://www.youtube.com/watch?v=fq4rNQ84kec
 
 #### Input Stage
 
