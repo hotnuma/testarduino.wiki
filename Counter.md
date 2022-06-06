@@ -7,16 +7,16 @@
     [https://forum.arduino.cc/t/best-microcontroller...](https://forum.arduino.cc/t/best-microcontroller-for-frequency-counter-up-to-30mhz/623439)  
     [https://forum.arduino.cc/t/faster-frequency...](https://forum.arduino.cc/t/faster-frequency-measurement/210735)  
 
+* SN74LV8154
+    
+    [https://www.google.com/search?q=SN74LV8154...](https://www.google.com/search?q=SN74LV8154&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj0-dS38Zf4AhXQh1wKHe4xD7kQ_AUoAnoECAIQBA&biw=1360&bih=603)  
+
 * GPS-based frequency counter
     
     https://github.com/JChristensen/gpsFreq  
     [https://forum.arduino.cc/t/gps-based...](https://forum.arduino.cc/t/gps-based-frequency-counter-library/142495)  
     https://www.lloydm.net/Demos/GPS_freq_counter.html  
     https://www.youtube.com/watch?v=gelZwNwaGcY
-
-* SN74LV8154
-    
-    [https://www.google.com/search?q=SN74LV8154...](https://www.google.com/search?q=SN74LV8154&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj0-dS38Zf4AhXQh1wKHe4xD7kQ_AUoAnoECAIQBA&biw=1360&bih=603)  
 
 * Using a GPS module as variable frequency reference standard
     
