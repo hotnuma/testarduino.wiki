@@ -18,10 +18,6 @@
     https://www.lloydm.net/Demos/GPS_freq_counter.html  
     https://www.youtube.com/watch?v=gelZwNwaGcY
 
-* Using a GPS module as variable frequency reference standard
-    
-    https://www.youtube.com/watch?v=M6SmdqMA-Dg
-
 * Arduino Timers and counters
 
     https://www.gammon.com.au/timers  
