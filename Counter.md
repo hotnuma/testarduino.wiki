@@ -15,6 +15,10 @@
     https://www.lloydm.net/Demos/GPS_freq_counter.html  
     https://www.youtube.com/watch?v=gelZwNwaGcY
 
+* SN74LV8154
+    
+    [https://www.google.com/search?q=SN74LV8154...](https://www.google.com/search?q=SN74LV8154&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj0-dS38Zf4AhXQh1wKHe4xD7kQ_AUoAnoECAIQBA&biw=1360&bih=603)  
+
 * Using a GPS module as variable frequency reference standard
     
     https://www.youtube.com/watch?v=M6SmdqMA-Dg
