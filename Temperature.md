@@ -55,9 +55,10 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
 #### Oven control
 
-* Constant Temperature Circuit
+* Oven Controllers
     
-    [https://circuitsarchive.org/circuits/various/constant-temper](https://circuitsarchive.org/circuits/various/constant-temperature-circuit/)
+    [https://circuitsarchive.org/circuits/various/constant-temper](https://circuitsarchive.org/circuits/various/constant-temperature-circuit/)  
+    http://techlib.com/electronics/ovenckts.htm  
 
 * Simple OCXOs
     
@@ -65,6 +66,3 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
     [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)  
     https://www.qsl.net/dl4yhf/dcf77_osc/index.html  
 
-* Oven Controllers
-    
-    http://techlib.com/electronics/ovenckts.htm
