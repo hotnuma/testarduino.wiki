@@ -54,6 +54,7 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
 * Oven Controllers
     
+    http://www.solorb.com/elect/constemp/index.html  
     [https://circuitsarchive.org/circuits/various/constant-temper](https://circuitsarchive.org/circuits/various/constant-temperature-circuit/)  
     http://techlib.com/electronics/ovenckts.htm  
 
