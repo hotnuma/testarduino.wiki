@@ -26,18 +26,15 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
 #### Thermistors
     
-* Steinhart–Hart equation
+* Steinhart–Hart
     
-    [https://en.wikipedia.org/wiki/Steinhart...](https://en.wikipedia.org/wiki/Steinhart%E2%80%93Hart_equation)
+    [https://en.wikipedia.org/wiki/Steinhart...](https://en.wikipedia.org/wiki/Steinhart%E2%80%93Hart_equation)  
+    [https://www.circuitbasics.com/arduino-thermistor...](https://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/)  
+    [https://robertvicol.com/tech/arduino-measuring...](https://robertvicol.com/tech/arduino-measuring-temperature-with-ntc-steinhart-hart-formula/)  
 
 * NTC Calculator
     
     [https://www.thinksrs.com/downloads/...](https://www.thinksrs.com/downloads/programs/therm%20calc/ntccalibrator/ntccalculator.html)
-
-* Thermistor tutorials
-    
-    [https://www.circuitbasics.com/arduino-thermistor...](https://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/)  
-    [https://robertvicol.com/tech/arduino-measuring...](https://robertvicol.com/tech/arduino-measuring-temperature-with-ntc-steinhart-hart-formula/)
 
 #### Sensors
 
