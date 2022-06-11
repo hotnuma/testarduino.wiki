@@ -52,6 +52,8 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
 #### Oven control
 
+http://www.industrial-electronics.com/innovative_7.html
+
 * Oven Controllers
     
     http://www.solorb.com/elect/constemp/index.html  
