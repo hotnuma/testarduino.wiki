@@ -38,7 +38,7 @@
 
 #### Common collector
 
-* 
+* 356 : The Emitter Follower
     
     https://www.youtube.com/watch?v=8f-nhjQ1jMk  
 
