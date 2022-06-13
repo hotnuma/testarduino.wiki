@@ -36,6 +36,12 @@
     
     [https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation](https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation_des_transistors_BJT_et_FET)
 
+#### Common collector
+
+* 
+    
+    https://www.youtube.com/watch?v=8f-nhjQ1jMk  
+
 #### Common emitter
 
 * 273 : Common Emitter Amplifier Design Tips & Shortcuts
