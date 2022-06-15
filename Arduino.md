@@ -46,3 +46,12 @@
     [https://docs.arduino.cc/built-in-examples/...](https://docs.arduino.cc/built-in-examples/analog/Smoothing)  
     [https://www.megunolink.com/articles/...](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/)  
 
+#### Other
+
+* Arduino registers
+    
+    [https://www.youtube.com/results?search_query=arduino+registe](https://www.youtube.com/results?search_query=arduino+registers)
+
+* Read/write EEPROM
+    
+    https://www.youtube.com/watch?v=Sus96TzvjT4
