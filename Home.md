@@ -42,14 +42,6 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 
 #### Other
 
-* Arduino registers
-    
-    [https://www.youtube.com/results?search_query=arduino+registe](https://www.youtube.com/results?search_query=arduino+registers)
-
-* Read/write EEPROM
-    
-    https://www.youtube.com/watch?v=Sus96TzvjT4
-
 * GPS
 
     https://github.com/jumejume1/Open-smart-GT-7U-GPS  
