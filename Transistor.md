@@ -24,15 +24,15 @@
     
     [https://www.electronics-tutorials.ws/amplifier/transistor-bi](https://www.electronics-tutorials.ws/amplifier/transistor-biasing.html)
 
-* collector-base feedback - Recherche Google
+* Collector-base feedback
     
     [https://www.google.com/search?channel=fs&client=ubuntu&q=col](https://www.google.com/search?channel=fs&client=ubuntu&q=collector-base+feedback)
 
-* Polarisation du transistor bipolaire. - YouTube
+* Polarisation du transistor bipolaire
     
     https://www.youtube.com/watch?v=Fg6v6M0Ne8M
 
-* Électronique/Polarisation des transistors BJT et FET — Wikilivres
+* Électronique/Polarisation des transistors BJT et FET
     
     [https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation](https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation_des_transistors_BJT_et_FET)
 
