@@ -1,13 +1,5 @@
 **[ [Home](https://github.com/hotnuma/testarduino/wiki/Home) | [Arduino](https://github.com/hotnuma/testarduino/wiki/Arduino) | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | Oscillator | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 
-* PPM Clock accuracy examples
-    
-    https://www.best-microcontroller-projects.com/ppm.html
-
-* PrecisionTime RTC
-    
-    https://lygte-info.dk/project/PrecisionTime%20UK.html
-
 #### 32768 Hz oscillators
 
 * Transistor
