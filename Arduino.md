@@ -28,3 +28,21 @@
     
     [https://create.arduino.cc/projecthub/akshayjoseph666/adding-](https://create.arduino.cc/projecthub/akshayjoseph666/adding-library-in-arduino-ide-7deb01)
 
+#### Analog reading
+    
+* Advance Arduino ADC
+
+    [https://www.arduino.cc/reference/...](https://www.arduino.cc/reference/en/language/functions/analog-io/analogreference/)  
+    https://skillbank.co.uk/arduino/measure.htm  
+    https://skillbank.co.uk/arduino/adc.htm  
+    https://www.gammon.com.au/adc  
+    https://www.youtube.com/watch?v=xI_qU2auVx8  
+    https://github.com/SensorsIot/ADC_Test/blob/master/ADC_Test.ino  
+    [http://riton-duino.blogspot.com/2018/11/arduino-les-performa](http://riton-duino.blogspot.com/2018/11/arduino-les-performances-de-ladc.html)
+
+* Moving average filter
+    
+    [https://maker.pro/arduino/tutorial/...](https://maker.pro/arduino/tutorial/how-to-clean-up-noisy-sensor-data-with-a-moving-average-filter)  
+    [https://docs.arduino.cc/built-in-examples/...](https://docs.arduino.cc/built-in-examples/analog/Smoothing)  
+    [https://www.megunolink.com/articles/...](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/)  
+
