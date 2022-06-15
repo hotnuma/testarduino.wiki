@@ -1,4 +1,4 @@
-**[ Home | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | [Oscillator](https://github.com/hotnuma/testarduino/wiki/Oscillator) | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
+**[ Home | [Arduino](https://github.com/hotnuma/testarduino/wiki/Arduino) | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | [Oscillator](https://github.com/hotnuma/testarduino/wiki/Oscillator) | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 
 #### Reference docs
 
