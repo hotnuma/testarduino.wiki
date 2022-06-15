@@ -6,21 +6,21 @@
     
     [https://www.electronics-notes.com/articles/analogue_circuits](https://www.electronics-notes.com/articles/analogue_circuits/transistor/circuit-types-formats.php)
 
-* 114 : Types of Transistor amplifiers
+* Types of Transistor amplifiers (w2aew 114)
     
     https://www.youtube.com/watch?v=zXh5gMc6kyU
 
 #### Biasing
 
-* 113 : Bias point and the class of amplifier operation
+* Bias point and the class of amplifier operation (w2aew 113)
     
     https://www.youtube.com/watch?v=c6cmkm3UPUI
 
-* 185 : Bias circuits and Beta dependence
+* Bias circuits and Beta dependence (w2aew 185)
     
     https://www.youtube.com/watch?v=YQlbPGNB-ys
 
-* Transistor Biasing and the Biasing of Transistors
+* Transistor Biasing
     
     [https://www.electronics-tutorials.ws/amplifier/transistor-bi](https://www.electronics-tutorials.ws/amplifier/transistor-biasing.html)
 
@@ -38,17 +38,17 @@
 
 #### Common collector
 
-* 356 : The Emitter Follower
+* The Emitter Follower (w2aew 356)
     
     https://www.youtube.com/watch?v=8f-nhjQ1jMk  
 
 #### Common emitter
 
-* 273 : Common Emitter Amplifier Design Tips & Shortcuts
+* Common Emitter Amplifier Design Tips & Shortcuts (w2aew 273)
     
     https://www.youtube.com/watch?v=VWY2WQcKJgk
 
-* 67 : Common Emitter Gain and Frequency Response
+* Common Emitter Gain and Frequency Response (w2aew 67)
     
     https://www.youtube.com/watch?v=NizrzRKQqII
 
