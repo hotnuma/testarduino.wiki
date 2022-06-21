@@ -12,9 +12,13 @@
 
 #### Crystal Oscillator
 
+* Basics
+    
+    https://www.nxp.com/docs/en/application-note/AN3208.pdf  
+
 * Examples
 
-    https://www.industrial-electronics.com/393_osc_6.html
+    https://www.industrial-electronics.com/393_osc_6.html  
 
 * CD4060 examples
     
