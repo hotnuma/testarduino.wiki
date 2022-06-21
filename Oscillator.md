@@ -10,6 +10,10 @@
     
     https://lygte-info.dk/project/PrecisionTime%20UK.html
 
+#### Crystal Oscillator
+
+https://www.industrial-electronics.com/393_osc_6.html
+
 #### 32768 Hz oscillators
 
 * Transistor
