@@ -16,8 +16,6 @@
 
     https://www.industrial-electronics.com/393_osc_6.html
 
-#### 32768 Hz oscillators
-
 * CD4060 examples
     
     https://www.onsemi.com/pdf/datasheet/cd4060bc-d.pdf  
