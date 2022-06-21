@@ -18,15 +18,6 @@
 
 #### 32768 Hz oscillators
 
-* Transistor
-    
-    http://educypedia.karadimov.info/library/AN-400.pdf  
-    https://www.zl2pd.com/img/xtalRefOsc/xro_Figure4.gif  
-    https://atomsoft.wordpress.com/2010/08/17/32khz-oscillator-reference-signal/  
-    [https://softsolder.com/2017/04/07/colpitts-oscillator-at-32-](https://softsolder.com/2017/04/07/colpitts-oscillator-at-32-768-khz/)  
-    [https://www.eleccircuit.com/wp-content/](https://www.eleccircuit.com/wp-content/uploads/2007/08/pulse-generator-oscillator-32768khz-by-watch-crystal-transistor.jpg)  
-    [https://electronics.stackexchange.com/...](https://electronics.stackexchange.com/questions/299392/)  
-
 * CD4060 examples
     
     https://www.onsemi.com/pdf/datasheet/cd4060bc-d.pdf  
