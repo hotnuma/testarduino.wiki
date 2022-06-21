@@ -12,7 +12,9 @@
 
 #### Crystal Oscillator
 
-https://www.industrial-electronics.com/393_osc_6.html
+* Examples
+
+    https://www.industrial-electronics.com/393_osc_6.html
 
 #### 32768 Hz oscillators
 
