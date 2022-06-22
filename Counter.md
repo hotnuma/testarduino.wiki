@@ -31,11 +31,10 @@
 * TTL Signal Conditioning
     
     [https://www.eevblog.com/forum/beginners/ttl-signal-condition](https://www.eevblog.com/forum/beginners/ttl-signal-conditioning/)
+    [https://static.wixstatic.com/media/e43988_3d33daf1fa574fa6a8](https://static.wixstatic.com/media/e43988_3d33daf1fa574fa6a84c94032f5d531a~mv2.jpg)  
 
 * Examples
     
-    [https://www.rhelectronics.store/frequency-counter-diy-kit-mo](https://www.rhelectronics.store/frequency-counter-diy-kit-module)  
-    [https://static.wixstatic.com/media/e43988_3d33daf1fa574fa6a8](https://static.wixstatic.com/media/e43988_3d33daf1fa574fa6a84c94032f5d531a~mv2.jpg)  
     [https://forums.futura-sciences.com/electronique/641302-circu](https://forums.futura-sciences.com/electronique/641302-circuit-dentree-dun-frequencemetre.html)  
     [https://www.sonelec-musique.com/electronique_realisations_fr](https://www.sonelec-musique.com/electronique_realisations_frequencemetre_etage_entree_002.html)  
     [https://www.sonelec-musique.com/electronique_realisations_fr](https://www.sonelec-musique.com/electronique_realisations_frequencemetre_etage_entree_001.html)  
