@@ -59,21 +59,3 @@
 * Common emitter
     
     https://electronics.stackexchange.com/questions/429900/
-
-#### Misc
-
-* Bipolar Transistor Cookbook
-    
-    [https://www.nutsvolts.com/magazine/article/bipolar_transisto](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_5)
-
-* Class A single transistor amp
-    
-    https://www.youtube.com/watch?v=QjfWp3VI93w
-
-* Two Transistor Amplifier Circuit
-    
-    [https://www.electronics-notes.com/articles/analogue_circuits](https://www.electronics-notes.com/articles/analogue_circuits/transistor/amplifier-npn-pnp-two-transistor-circuit.php)
-
-* Two Transistor Amplifier
-    
-    https://envirementalb.com/two-transistor-amplifier/
