@@ -34,7 +34,6 @@
 
 * Examples
     
-    [https://www.google.com/search?q=etage+entr%C3%A9e+frequencem](https://www.google.com/search?q=etage+entr%C3%A9e+frequencemetre&tbm=isch&ictx=1&tbs=rimg:CYbZNfR9VNbrIgiG2TX0fVTW6yoSCYbZNfR9VNbrEaO4Yooqb3Yr&client=ubuntu&hl=fr&sa=X&ved=2ahUKEwj05fHcofP3AhUDhlwKHUwYCCIQiRx6BAgAEAQ&biw=1396&bih=726)  
     [https://www.rhelectronics.store/frequency-counter-diy-kit-mo](https://www.rhelectronics.store/frequency-counter-diy-kit-module)  
     [https://static.wixstatic.com/media/e43988_3d33daf1fa574fa6a8](https://static.wixstatic.com/media/e43988_3d33daf1fa574fa6a84c94032f5d531a~mv2.jpg)  
     [https://forums.futura-sciences.com/electronique/641302-circu](https://forums.futura-sciences.com/electronique/641302-circuit-dentree-dun-frequencemetre.html)  
