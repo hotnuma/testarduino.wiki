@@ -30,7 +30,7 @@
 
 * Single transistor
     
-    [https://www.eevblog.com/forum/beginners/ttl-signal-condition](https://www.eevblog.com/forum/beginners/ttl-signal-conditioning/)
+    [https://www.eevblog.com/forum/beginners/ttl-signal-condition](https://www.eevblog.com/forum/beginners/ttl-signal-conditioning/)  
     [https://static.wixstatic.com/media/e43988_3d33daf1fa574fa6a8](https://static.wixstatic.com/media/e43988_3d33daf1fa574fa6a84c94032f5d531a~mv2.jpg)  
     [https://www.sonelec-musique.com/electronique_realisations_fr](https://www.sonelec-musique.com/electronique_realisations_frequencemetre_etage_entree_002.html)  
 
