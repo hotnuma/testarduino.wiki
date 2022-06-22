@@ -39,7 +39,6 @@
     
     [https://forums.futura-sciences.com/electronique/641302-circu](https://forums.futura-sciences.com/electronique/641302-circuit-dentree-dun-frequencemetre.html)  
     [https://www.sonelec-musique.com/electronique_realisations_fr](https://www.sonelec-musique.com/electronique_realisations_frequencemetre_etage_entree_001.html)  
-    [http://portelatine.chez-alice.fr/electronique/montages/freq/](http://portelatine.chez-alice.fr/electronique/montages/freq/freq.html)  
     [http://www.radioman33.com/pages/mes-constructions/ameliorati](http://www.radioman33.com/pages/mes-constructions/amelioration-d-un-petit-kit-frequencemetre.html)  
     [https://forum.retrotechnique.org/t/frequencemetre-testeur-de](https://forum.retrotechnique.org/t/frequencemetre-testeur-de-quartz/20876/19?page=2)  
     http://www.py2bbs.qsl.br/freq_dl4yhf.php  
