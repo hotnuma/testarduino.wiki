@@ -46,6 +46,14 @@
     [https://docs.arduino.cc/built-in-examples/...](https://docs.arduino.cc/built-in-examples/analog/Smoothing)  
     [https://www.megunolink.com/articles/...](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/)  
 
+#### PID Library
+
+* Reference
+    
+    https://github.com/br3ttb/Arduino-PID-Library/  
+    https://playground.arduino.cc/Code/PIDLibrary/  
+    https://playground.arduino.cc/Code/PIDLibrary/  
+
 #### Other
 
 * Arduino registers
