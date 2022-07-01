@@ -40,6 +40,8 @@
     https://github.com/SensorsIot/ADC_Test/blob/master/ADC_Test.ino  
     [http://riton-duino.blogspot.com/2018/11/arduino-les-performa](http://riton-duino.blogspot.com/2018/11/arduino-les-performances-de-ladc.html)
 
+#### Filtering
+
 * Moving average filter
     
     [https://maker.pro/arduino/tutorial/...](https://maker.pro/arduino/tutorial/how-to-clean-up-noisy-sensor-data-with-a-moving-average-filter)  
