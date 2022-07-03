@@ -10,6 +10,10 @@
     
     https://www.youtube.com/watch?v=zXh5gMc6kyU
 
+* Bipolar Transistor Cookbook
+    
+    [https://www.nutsvolts.com/magazine/article/...](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_3)  
+
 #### Biasing
 
 * Bias point and the class of amplifier operation (w2aew 113)
