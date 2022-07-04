@@ -40,6 +40,12 @@
     https://github.com/SensorsIot/ADC_Test/blob/master/ADC_Test.ino  
     [http://riton-duino.blogspot.com/2018/11/arduino-les-performa](http://riton-duino.blogspot.com/2018/11/arduino-les-performances-de-ladc.html)
 
+#### ADS1115
+
+* Examples
+    
+    https://passionelectronique.fr/tutorial-ads1115/  
+
 #### Filtering
 
 * Moving average filter
