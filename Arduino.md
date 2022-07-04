@@ -2,6 +2,10 @@
 
 #### Reference docs
 
+* ATmega328P Datasheet
+    
+    [https://ww1.microchip.com/.../ATmega328P_Datasheet.pdf](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf)  
+
 * Uno Rev 3
     
     [https://forums.futura-sciences.com/pinout](https://forums.futura-sciences.com/attachments/electronique/385612d1553182399-utilisation-spi-arduino-controler-un-generateur-arduino-pin.png)  
