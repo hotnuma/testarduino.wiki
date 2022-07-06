@@ -32,9 +32,9 @@
     
     [https://create.arduino.cc/projecthub/akshayjoseph666/adding-](https://create.arduino.cc/projecthub/akshayjoseph666/adding-library-in-arduino-ide-7deb01)
 
-#### Analog reading
+#### ADC
     
-* Advance Arduino ADC
+* Examples
 
     [https://www.arduino.cc/reference/...](https://www.arduino.cc/reference/en/language/functions/analog-io/analogreference/)  
     https://skillbank.co.uk/arduino/measure.htm  
