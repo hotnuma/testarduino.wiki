@@ -34,13 +34,11 @@
 
 #### ADC
     
-* Examples
+* Arduino
 
     [https://www.arduino.cc/reference/...](https://www.arduino.cc/reference/en/language/functions/analog-io/analogreference/)  
 
-#### ADS1115
-
-* Examples
+* ADS1115
     
     https://passionelectronique.fr/tutorial-ads1115/  
 
