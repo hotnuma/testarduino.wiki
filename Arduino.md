@@ -37,6 +37,7 @@
 * ADS1115
     
     https://passionelectronique.fr/tutorial-ads1115/  
+    https://www.best-microcontroller-projects.com/ads1115.html  
 
 #### Filtering
 
