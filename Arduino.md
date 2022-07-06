@@ -70,6 +70,10 @@
     
     https://www.youtube.com/watch?v=Sus96TzvjT4
 
+* Arduino Comparator
+    
+    https://www.youtube.com/watch?v=0vRF8Ce9umE  
+
 * Button library
     
     https://www.arduino.cc/reference/en/libraries/button/  
