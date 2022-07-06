@@ -16,10 +16,6 @@
     
     [https://ww1.microchip.com/.../ATmega328P_Datasheet.pdf](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf)  
 
-* 20 MHz bootloader
-    
-    https://forum.arduino.cc/t/atmega328p-16mhz-or-20mhz/996802
-
 * Install Arduino IDE
     
     https://www.arduino.cc/en/Guide/Linux
