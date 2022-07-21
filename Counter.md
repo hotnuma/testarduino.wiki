@@ -20,6 +20,7 @@
     [https://forum.arduino.cc/t/faster-frequency...](https://forum.arduino.cc/t/faster-frequency-measurement/210735)  
     https://swharden.com/blog/2019-08-03-usb-frequency-counter/  
     https://github.com/swharden/USB-Counter  
+    [https://github.com/qubitqualia/SN74LV8154...](https://github.com/qubitqualia/SN74LV8154-Dual-16-bit-counter-IC-Driver-for-Arduino)
     [https://www.google.com/search?q=SN74LV8154...](https://www.google.com/search?q=SN74LV8154&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj0-dS38Zf4AhXQh1wKHe4xD7kQ_AUoAnoECAIQBA&biw=1360&bih=603)  
 
 * SAMD51
