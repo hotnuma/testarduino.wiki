@@ -36,6 +36,7 @@
     https://skillbank.co.uk/arduino/adc.htm  
     https://skillbank.co.uk/arduino/measure.htm  
     https://www.gammon.com.au/adc  
+    [http://riton-duino.blogspot.com/2018/11/arduino-les-performa](http://riton-duino.blogspot.com/2018/11/arduino-les-performances-de-ladc.html)  
 
 * ADS1115
     
