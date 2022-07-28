@@ -33,6 +33,7 @@
 * Arduino
 
     [https://www.arduino.cc/reference/...](https://www.arduino.cc/reference/en/language/functions/analog-io/analogreference/)  
+    https://skillbank.co.uk/arduino/adc.htm  
     https://skillbank.co.uk/arduino/measure.htm  
 
 * ADS1115
