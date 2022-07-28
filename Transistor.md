@@ -12,7 +12,9 @@
 
 * Bipolar Transistor Cookbook
     
-    [https://www.nutsvolts.com/magazine/article/...](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_3)  
+    [https://www.nutsvolts.com/magazine/article/bipolar_3](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_3)  
+    [https://www.nutsvolts.com/magazine/article/bipolar_5](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_5)  
+
 
 #### Biasing
 
