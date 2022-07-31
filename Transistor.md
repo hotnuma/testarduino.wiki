@@ -59,7 +59,7 @@
     
     https://www.youtube.com/watch?v=1IYOGhS2OZc  
 
-* Common Emitter Circuits
+* Common Emitter Circuits (The Offset Volt)
     
     https://www.youtube.com/watch?v=EoQiy--39sY
 
