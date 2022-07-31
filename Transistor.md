@@ -59,10 +59,6 @@
     
     https://www.youtube.com/watch?v=1IYOGhS2OZc  
 
-* Common Emitter Gain and Frequency Response (w2aew 67)
-    
-    https://www.youtube.com/watch?v=NizrzRKQqII
-
 * Common Emitter Circuits
     
     https://www.youtube.com/watch?v=EoQiy--39sY
