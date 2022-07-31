@@ -66,6 +66,6 @@
     
     https://www.youtube.com/watch?v=EoQiy--39sY
 
-* Common emitter
+* Common Emitter
     
     https://electronics.stackexchange.com/questions/429900/
