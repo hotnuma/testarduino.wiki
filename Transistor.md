@@ -66,3 +66,9 @@
 * Common Emitter
     
     https://electronics.stackexchange.com/questions/429900/
+
+#### Other
+
+* Where Does 26mV Come From in re
+    
+    https://www.youtube.com/watch?v=LKqUOvfStU0  
