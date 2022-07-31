@@ -48,3 +48,11 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 
     https://github.com/jumejume1/Open-smart-GT-7U-GPS  
     https://github.com/mikalhart/TinyGPSPlus
+
+
+
+
+* Collector-base feedback
+    
+    [https://www.google.com/search?channel=fs&client=ubuntu&q=col](https://www.google.com/search?channel=fs&client=ubuntu&q=collector-base+feedback)
+
