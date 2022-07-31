@@ -51,6 +51,10 @@
     
     https://www.youtube.com/watch?v=VWY2WQcKJgk
 
+* Common Emitter Gain and Frequency Response (w2aew 67)
+    
+    https://www.youtube.com/watch?v=NizrzRKQqII
+
 * Design of the Bias Circuit
     
     https://www.youtube.com/watch?v=1IYOGhS2OZc  
