@@ -56,3 +56,6 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
     
     [https://www.google.com/search?channel=fs&client=ubuntu&q=col](https://www.google.com/search?channel=fs&client=ubuntu&q=collector-base+feedback)
 
+* Polarisation du transistor bipolaire
+    
+    https://www.youtube.com/watch?v=Fg6v6M0Ne8M
