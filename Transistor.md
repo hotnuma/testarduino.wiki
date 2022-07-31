@@ -55,7 +55,7 @@
     
     https://www.youtube.com/watch?v=NizrzRKQqII
 
-* Design of the Bias Circuit
+* Design of the Bias Circuit (rolinychupetin)
     
     https://www.youtube.com/watch?v=1IYOGhS2OZc  
 
