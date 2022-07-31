@@ -69,6 +69,6 @@
 
 #### Other
 
-* Where Does 26mV Come From in re
+* Where Does 26mV Come From in re (The Offset Volt 100) 
     
     https://www.youtube.com/watch?v=LKqUOvfStU0  
