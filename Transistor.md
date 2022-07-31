@@ -12,9 +12,14 @@
 
 * Bipolar Transistor Cookbook
     
+    [https://www.nutsvolts.com/magazine/article/bipolar_1](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_1)  
+    [https://www.nutsvolts.com/magazine/article/bipolar_2](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_2)  
     [https://www.nutsvolts.com/magazine/article/bipolar_3](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_3)  
+    [https://www.nutsvolts.com/magazine/article/bipolar_4](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_4)  
     [https://www.nutsvolts.com/magazine/article/bipolar_5](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_5)  
-
+    [https://www.nutsvolts.com/magazine/article/bipolar_6](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_6)  
+    [https://www.nutsvolts.com/magazine/article/bipolar_7](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_7)  
+    [https://www.nutsvolts.com/magazine/article/bipolar_8](https://www.nutsvolts.com/magazine/article/bipolar_transistor_cookbook_part_8)  
 
 #### Biasing
 
