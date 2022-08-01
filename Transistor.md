@@ -31,6 +31,10 @@
     
     https://www.youtube.com/watch?v=YQlbPGNB-ys
 
+* Collector Feedback Bias Circuit (The Organic Chemistry Tutor)
+    
+    https://www.youtube.com/watch?v=EzanqOFnCx4  
+
 #### Common emitter
 
 * Common Emitter Amplifier Design Tips & Shortcuts (w2aew 273)
