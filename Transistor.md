@@ -49,13 +49,13 @@
     
     https://www.youtube.com/watch?v=EoQiy--39sY
 
-* Common Emitter
-    
-    https://electronics.stackexchange.com/questions/429900/
-
 * Voltage Divider Bias Circuit (The Organic Chemistry Tutor)
     
     https://www.youtube.com/watch?v=jPSIQDyKm90  
+
+* Common Emitter
+    
+    https://electronics.stackexchange.com/questions/429900/
 
 #### Common collector
 
