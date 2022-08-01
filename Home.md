@@ -59,3 +59,7 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 * Polarisation du transistor bipolaire
     
     https://www.youtube.com/watch?v=Fg6v6M0Ne8M
+
+* Transistor Biasing
+    
+    [https://www.electronics-tutorials.ws/amplifier/transistor-bi](https://www.electronics-tutorials.ws/amplifier/transistor-biasing.html)
