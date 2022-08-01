@@ -63,3 +63,7 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 * Transistor Biasing
     
     [https://www.electronics-tutorials.ws/amplifier/transistor-bi](https://www.electronics-tutorials.ws/amplifier/transistor-biasing.html)
+
+* Polarisation des transistors BJT et FET
+    
+    [https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation](https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation_des_transistors_BJT_et_FET)
