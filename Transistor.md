@@ -31,10 +31,6 @@
     
     https://www.youtube.com/watch?v=YQlbPGNB-ys
 
-* Polarisation des transistors BJT et FET
-    
-    [https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation](https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation_des_transistors_BJT_et_FET)
-
 #### Common emitter
 
 * Common Emitter Amplifier Design Tips & Shortcuts (w2aew 273)
