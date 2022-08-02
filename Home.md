@@ -27,7 +27,7 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 
     https://www.youtube.com/watch?v=K03Rom3Cs28
 
-* Solving Op Amp circuits
+* Solving Op Amp circuits (Dan Bullard)
     
     https://www.youtube.com/watch?v=iItYjrScGqU
 
