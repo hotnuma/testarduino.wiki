@@ -1,12 +1,5 @@
 **[ Home | [Arduino](https://github.com/hotnuma/testarduino/wiki/Arduino) | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | [Oscillator](https://github.com/hotnuma/testarduino/wiki/Oscillator) | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 
-#### Printed circuit
-
-* Prototyping
-    
-    [https://hackaday.com/2016/05/04/...](https://hackaday.com/2016/05/04/getting-ugly-dead-bugs-and-going-to-manhattan/)  
-    https://forums.parallax.com/discussion/163128/  
-
 #### Power supply & references
 
 https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
@@ -51,6 +44,13 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 
 
 
+
+#### Misc
+
+* Prototyping
+    
+    [https://hackaday.com/2016/05/04/...](https://hackaday.com/2016/05/04/getting-ugly-dead-bugs-and-going-to-manhattan/)  
+    https://forums.parallax.com/discussion/163128/  
 
 * Collector-base feedback
     
