@@ -4,11 +4,11 @@
 
 * Transistor Circuit Types
     
-    [https://www.electronics-notes.com/articles/analogue_circuits](https://www.electronics-notes.com/articles/analogue_circuits/transistor/circuit-types-formats.php)
+    [https://www.electronics-notes.com/articles/analogue_circuits](https://www.electronics-notes.com/articles/analogue_circuits/transistor/circuit-types-formats.php)  
 
 * Types of Transistor amplifiers (w2aew 114)
     
-    https://www.youtube.com/watch?v=zXh5gMc6kyU
+    https://www.youtube.com/watch?v=zXh5gMc6kyU  
 
 * Bipolar Transistor Cookbook
     
@@ -25,25 +25,29 @@
 
 * Bias point and the class of amplifier operation (w2aew 113)
     
-    https://www.youtube.com/watch?v=c6cmkm3UPUI
+    https://www.youtube.com/watch?v=c6cmkm3UPUI  
 
 * Bias circuits and Beta dependence (w2aew 185)
     
-    https://www.youtube.com/watch?v=YQlbPGNB-ys
+    https://www.youtube.com/watch?v=YQlbPGNB-ys  
 
 * Collector Feedback Bias Circuit (The Organic Chemistry Tutor)
     
     https://www.youtube.com/watch?v=EzanqOFnCx4  
 
+* Collector Feedback Biasing (Neso Academy)
+    
+    https://www.youtube.com/watch?v=wg0OqrUXDjI  
+
 #### Common emitter
 
 * Common Emitter Amplifier Design Tips & Shortcuts (w2aew 273)
     
-    https://www.youtube.com/watch?v=VWY2WQcKJgk
+    https://www.youtube.com/watch?v=VWY2WQcKJgk  
 
 * Common Emitter Gain and Frequency Response (w2aew 67)
     
-    https://www.youtube.com/watch?v=NizrzRKQqII
+    https://www.youtube.com/watch?v=NizrzRKQqII  
 
 * Design of the Bias Circuit (rolinychupetin)
     
@@ -51,7 +55,7 @@
 
 * Common Emitter Circuits (The Offset Volt 29)
     
-    https://www.youtube.com/watch?v=EoQiy--39sY
+    https://www.youtube.com/watch?v=EoQiy--39sY  
 
 * Voltage Divider Bias Circuit (The Organic Chemistry Tutor)
     
@@ -59,7 +63,7 @@
 
 * Common Emitter
     
-    https://electronics.stackexchange.com/questions/429900/
+    https://electronics.stackexchange.com/questions/429900/  
 
 #### Common collector
 
