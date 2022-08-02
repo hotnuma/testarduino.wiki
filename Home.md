@@ -23,7 +23,7 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 
 #### OP Amp
 
-* Circuits basics
+* Basics of Opamp circuits (w2aew 75)
 
     https://www.youtube.com/watch?v=K03Rom3Cs28
 
