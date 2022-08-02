@@ -2,24 +2,24 @@
 
 #### Power supply & references
 
-https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
+https://www.sonelec-musique.com/electronique_theorie_ref_tension.html  
 
 * Typical 7805
 
-    [https://aws1.discourse-cdn.com/arduino/...](https://aws1.discourse-cdn.com/arduino/original/4X/c/f/1/cf1ee8f6dd8c20878a2f42ff9287faaab5b41004.png)
+    [https://aws1.discourse-cdn.com/arduino/...](https://aws1.discourse-cdn.com/arduino/original/4X/c/f/1/cf1ee8f6dd8c20878a2f42ff9287faaab5b41004.png)  
 
 * LM317 with protection
     
-    [https://www.arrow.com/en/reference-designs/...](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)
+    [https://www.arrow.com/en/reference-designs/...](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)  
 
 * TL431
     
     https://en.wikipedia.org/wiki/TL431  
-    [https://upload.wikimedia.org/wikipedia/...](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)
+    [https://upload.wikimedia.org/wikipedia/...](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)  
 
 * LM4040 / TL431
     
-    https://tutoduino.fr/blog-tension-de-reference/
+    https://tutoduino.fr/blog-tension-de-reference/  
 
 #### OP Amp
 
@@ -40,7 +40,7 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 * GPS
 
     https://github.com/jumejume1/Open-smart-GT-7U-GPS  
-    https://github.com/mikalhart/TinyGPSPlus
+    https://github.com/mikalhart/TinyGPSPlus  
 
 
 
