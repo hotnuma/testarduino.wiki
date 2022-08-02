@@ -25,15 +25,15 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 
 * Basics of Opamp circuits (w2aew 75)
 
-    https://www.youtube.com/watch?v=K03Rom3Cs28
+    https://www.youtube.com/watch?v=K03Rom3Cs28  
 
 * Solving Op Amp circuits (Dan Bullard)
     
-    https://www.youtube.com/watch?v=iItYjrScGqU
+    https://www.youtube.com/watch?v=iItYjrScGqU  
 
-* Signal Conditioning
+* Op Amp Signal Conditioning (w2aew 328)
     
-    https://www.youtube.com/watch?v=OlhN7ADpKds
+    https://www.youtube.com/watch?v=OlhN7ADpKds  
 
 #### Other
 
