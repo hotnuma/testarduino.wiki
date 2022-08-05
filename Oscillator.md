@@ -45,7 +45,7 @@
     
     [https://41j.com/blog/2014/12/npn-common-collector-colpitts-o](https://41j.com/blog/2014/12/npn-common-collector-colpitts-oscillator-notes/)  
     https://www.youtube.com/watch?v=blalAktxFoI (w2aew 123)  
-    https://www.youtube.com/watch?v=r2FoDw_h5RU
+    https://www.youtube.com/watch?v=r2FoDw_h5RU (learnelectronics)  
 
 * Common emitter
     
