@@ -50,7 +50,7 @@
 * Common emitter
     
     https://www.youtube.com/watch?v=Em4a9pKRb2g (element14)  
-    https://www.youtube.com/watch?v=BXcJxeEQo-M
+    https://www.youtube.com/watch?v=BXcJxeEQo-M (The Offset Volt)  
 
 * Common base
 
@@ -69,4 +69,4 @@
     
 * Measuring coil and IF transformer
     
-    https://www.youtube.com/watch?v=Ff5xOENID7w&t=495s
+    https://www.youtube.com/watch?v=Ff5xOENID7w  
