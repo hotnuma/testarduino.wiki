@@ -27,7 +27,6 @@
     http://hackersbench.com/Projects/1Hz/  
     [https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
     https://electronics.stackexchange.com/questions/547694/  
-    [https://www.electroschematics.com/1hz-generator-and-2hertz-o](https://www.electroschematics.com/1hz-generator-and-2hertz-oscillator/)
 
 #### Pierce
 
