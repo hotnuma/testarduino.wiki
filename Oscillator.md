@@ -24,7 +24,6 @@
     
     https://www.onsemi.com/pdf/datasheet/cd4060bc-d.pdf  
     http://hackersbench.com/Projects/1Hz/  
-    https://i.ibb.co/wKXc00N/32768-oscillator.png  
     [https://www.sonelec-musique.com/electronique...](https://www.sonelec-musique.com/electronique_realisations_base_temps_001.html)  
     https://www.youtube.com/watch?v=LnpePwbIpTg  
     https://electronics.stackexchange.com/questions/547694/  
