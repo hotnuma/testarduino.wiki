@@ -33,7 +33,7 @@
 * Examples
     
     https://www.onsemi.com/pub/collateral/and9983-d.pdf  
-    https://www.youtube.com/watch?v=tb1-EF_F2Rk  
+    https://www.youtube.com/watch?v=tb1-EF_F2Rk (CarlsonsLab)  
 
 #### Colpitts
 
