@@ -67,6 +67,6 @@
 
 #### Other
     
-* Measuring coil and IF transformer
+* Measuring coil and IF transformer (w2aew 199)
     
-    https://www.youtube.com/watch?v=Ff5xOENID7w (w2aew 199)  
+    https://www.youtube.com/watch?v=Ff5xOENID7w  
