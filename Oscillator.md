@@ -49,7 +49,7 @@
 
 * Common emitter
     
-    https://www.youtube.com/watch?v=Em4a9pKRb2g  
+    https://www.youtube.com/watch?v=Em4a9pKRb2g (element14)  
     https://www.youtube.com/watch?v=BXcJxeEQo-M
 
 * Common base
