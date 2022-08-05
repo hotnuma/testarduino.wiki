@@ -41,29 +41,3 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 
     https://github.com/jumejume1/Open-smart-GT-7U-GPS  
     https://github.com/mikalhart/TinyGPSPlus  
-
-
-
-
-#### Misc
-
-* Prototyping
-    
-    [https://hackaday.com/2016/05/04/...](https://hackaday.com/2016/05/04/getting-ugly-dead-bugs-and-going-to-manhattan/)  
-    https://forums.parallax.com/discussion/163128/  
-
-* Collector-base feedback
-    
-    [https://www.google.com/search?channel=fs&client=ubuntu&q=col](https://www.google.com/search?channel=fs&client=ubuntu&q=collector-base+feedback)
-
-* Polarisation du transistor bipolaire
-    
-    https://www.youtube.com/watch?v=Fg6v6M0Ne8M
-
-* Transistor Biasing
-    
-    [https://www.electronics-tutorials.ws/amplifier/transistor-bi](https://www.electronics-tutorials.ws/amplifier/transistor-biasing.html)
-
-* Polarisation des transistors BJT et FET
-    
-    [https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation](https://fr.wikibooks.org/wiki/%C3%89lectronique/Polarisation_des_transistors_BJT_et_FET)
