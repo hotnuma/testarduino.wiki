@@ -69,4 +69,4 @@
     
 * Measuring coil and IF transformer
     
-    https://www.youtube.com/watch?v=Ff5xOENID7w  
+    https://www.youtube.com/watch?v=Ff5xOENID7w (w2aew 199)  
