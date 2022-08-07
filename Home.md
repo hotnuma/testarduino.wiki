@@ -37,6 +37,10 @@ https://www.sonelec-musique.com/electronique_theorie_ref_tension.html
 
 #### Other
 
+* How to Measure Output Impedance (w2aew 138)
+    
+    https://www.youtube.com/watch?v=ieAhBejHe2M  
+
 * GPS
 
     https://github.com/jumejume1/Open-smart-GT-7U-GPS  
