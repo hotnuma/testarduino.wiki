@@ -2,7 +2,7 @@
 
 #### Power supply & references
 
-* Reference
+* Basics
     
     https://www.sonelec-musique.com/electronique_theorie_ref_tension.html  
 
