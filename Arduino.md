@@ -57,7 +57,7 @@
     
     https://www.youtube.com/watch?v=jYOYgU2vlSE  
 
-* Button libraries
+* Libraries
     
     https://www.arduino.cc/reference/en/libraries/button/  
     https://www.arduino.cc/reference/en/libraries/ezbutton/  
