@@ -55,15 +55,11 @@
 
 * Button Debounce
     
-    https://www.youtube.com/watch?v=jYOYgU2vlSE  
+    https://www.youtube.com/watch?v=jYOYgU2vlSE (educ8s.tv)  
 
 * Libraries
     
     https://www.arduino.cc/reference/en/libraries/button/  
-    https://www.arduino.cc/reference/en/libraries/ezbutton/  
-    https://www.arduino.cc/reference/en/libraries/button-arduino/  
-    https://www.arduino.cc/reference/en/libraries/jc_button/  
-    https://github.com/JChristensen/JC_Button  
 
 #### PID Controler
 
