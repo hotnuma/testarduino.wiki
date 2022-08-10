@@ -4,7 +4,7 @@
 
 * Basics
     
-    https://www.sonelec-musique.com/electronique_theorie_ref_tension.html  
+    [https://www.sonelec-musique.com/...ref_tension.html](https://www.sonelec-musique.com/electronique_theorie_ref_tension.html)  
 
 * Typical 7805
 
