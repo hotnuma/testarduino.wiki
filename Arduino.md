@@ -51,9 +51,23 @@
     [https://docs.arduino.cc/built-in-examples/...](https://docs.arduino.cc/built-in-examples/analog/Smoothing)  
     [https://www.megunolink.com/articles/...](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/)  
 
-#### PID Library
+#### Buttons
 
-* Reference
+* Button Debounce
+    
+    https://www.youtube.com/watch?v=jYOYgU2vlSE  
+
+* Button libraries
+    
+    https://www.arduino.cc/reference/en/libraries/button/  
+    https://www.arduino.cc/reference/en/libraries/ezbutton/  
+    https://www.arduino.cc/reference/en/libraries/button-arduino/  
+    https://www.arduino.cc/reference/en/libraries/jc_button/  
+    https://github.com/JChristensen/JC_Button  
+
+#### PID Controler
+
+* Libraries
     
     https://playground.arduino.cc/Code/PIDLibrary/  
     https://github.com/br3ttb/Arduino-PID-Library/  
@@ -63,12 +77,4 @@
 
 * Read/write EEPROM
     
-    https://www.youtube.com/watch?v=Sus96TzvjT4
-
-* Button library
-    
-    https://www.arduino.cc/reference/en/libraries/button/  
-    https://www.arduino.cc/reference/en/libraries/ezbutton/  
-    https://www.arduino.cc/reference/en/libraries/button-arduino/  
-    https://www.arduino.cc/reference/en/libraries/jc_button/  
-    https://github.com/JChristensen/JC_Button  
+    https://www.youtube.com/watch?v=Sus96TzvjT4  
