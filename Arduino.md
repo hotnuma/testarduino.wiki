@@ -67,6 +67,11 @@
 
 #### PID Controler
 
+* Slow Response PID
+    
+    [https://electronics.stackexchange.com/questions/334457/](https://electronics.stackexchange.com/questions/334457/suggestions-for-tuning-slow-response-pid-fire-box-control)  
+    [https://stackoverflow.com/questions/26508261/](https://stackoverflow.com/questions/26508261/tuning-pid-in-systems-with-delay)  
+
 * Libraries
     
     https://playground.arduino.cc/Code/PIDLibrary/  
