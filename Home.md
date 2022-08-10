@@ -2,7 +2,9 @@
 
 #### Power supply & references
 
-https://www.sonelec-musique.com/electronique_theorie_ref_tension.html  
+* Reference
+    
+    https://www.sonelec-musique.com/electronique_theorie_ref_tension.html  
 
 * Typical 7805
 
