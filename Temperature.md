@@ -20,8 +20,7 @@
 
 * MCP9808
     
-    [https://learn.adafruit.com/adafruit-mcp9808...](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide)  
-    [https://learn.adafruit.com/adafruit-mcp9808...](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide/arduino-code)
+    [https://learn.adafruit.com/adafruit-mcp9808...](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide?view=all)  
 
 #### Oven Controllers
 
