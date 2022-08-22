@@ -52,16 +52,6 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
 #### Oven control
 
-http://www.industrial-electronics.com/innovative_7.html
-
 * Oven Controllers
-    
-    http://www.solorb.com/elect/constemp/index.html  
-    http://techlib.com/electronics/ovenckts.htm  
 
-* Simple OCXOs
-    
-    http://romanblack.com/xoven.htm  
-    [https://www.eevblog.com/forum/projects/worlds-smallest-cheap](https://www.eevblog.com/forum/projects/worlds-smallest-cheapest-diy-temperature-controlled-oven/)  
-    https://www.qsl.net/dl4yhf/dcf77_osc/index.html  
-
+    https://www.youtube.com/watch?v=CC9QpXVMdLE (EB #239)  
