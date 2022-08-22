@@ -26,6 +26,10 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
 #### Thermistors
     
+* Reference
+    
+    https://learn.adafruit.com/thermistor?view=all  
+    
 * Steinhart–Hart
     
     [https://en.wikipedia.org/wiki/Steinhart...](https://en.wikipedia.org/wiki/Steinhart%E2%80%93Hart_equation)  
