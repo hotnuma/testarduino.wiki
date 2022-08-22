@@ -63,5 +63,7 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 * Examples
     
     http://www.solorb.com/elect/constemp/index.html  
-    http://techlib.com/electronics/ovenckts.htm  
     https://www.youtube.com/watch?v=CC9QpXVMdLE (EB #239)  
+    http://techlib.com/electronics/ovenckts.htm  
+    https://www.craig.copperleife.com/tech/thermo/  
+    https://www.electronicszone.it/testing/electhermostat_en.php  
