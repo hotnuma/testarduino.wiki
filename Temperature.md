@@ -18,13 +18,6 @@
 
 #### Sensors
 
-* Accuracy
-
-    TMP117 0.1°C  
-    MCP9808 0.25°C  
-    DS18B20 0.5°C  
-    LM35 0.5°C  
-
 * MCP9808
     
     [https://learn.adafruit.com/adafruit-mcp9808...](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide)  
