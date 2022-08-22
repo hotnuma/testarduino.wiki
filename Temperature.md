@@ -56,6 +56,10 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 
 #### Oven Controllers
 
-* Examples
+* Reference
+    
+    http://www.industrial-electronics.com/innovative_7.html  
 
+* Examples
+    
     https://www.youtube.com/watch?v=CC9QpXVMdLE (EB #239)  
