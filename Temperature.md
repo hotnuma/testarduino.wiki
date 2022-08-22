@@ -50,8 +50,8 @@ https://en.wikipedia.org/wiki/List_of_thermal_conductivities
     [https://learn.adafruit.com/adafruit-mcp9808...](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide)  
     [https://learn.adafruit.com/adafruit-mcp9808...](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide/arduino-code)
 
-#### Oven control
+#### Oven Controllers
 
-* Oven Controllers
+* Examples
 
     https://www.youtube.com/watch?v=CC9QpXVMdLE (EB #239)  
