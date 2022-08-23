@@ -4,8 +4,8 @@
 
 * TL431 / LM4040
     
-    https://en.wikipedia.org/wiki/TL431  
     [https://www.sonelec-musique.com/...](https://www.sonelec-musique.com/electronique_theorie_ref_tension.html)  
+    https://en.wikipedia.org/wiki/TL431  
     [https://upload.wikimedia.org/wikipedia/...](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)  
     https://tutoduino.fr/blog-tension-de-reference/  
 
