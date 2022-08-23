@@ -14,13 +14,10 @@
     
     [https://www.arrow.com/en/reference-designs/...](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)  
 
-* TL431
+* TL431 / LM4040
     
     https://en.wikipedia.org/wiki/TL431  
     [https://upload.wikimedia.org/wikipedia/...](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)  
-
-* LM4040 / TL431
-    
     https://tutoduino.fr/blog-tension-de-reference/  
 
 #### OP Amp
