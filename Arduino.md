@@ -76,6 +76,6 @@
 
 #### Other
 
-* Read/write EEPROM
+* Read/write EEPROM (Electronoobs)
     
     https://www.youtube.com/watch?v=Sus96TzvjT4  
