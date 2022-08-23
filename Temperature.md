@@ -5,16 +5,12 @@
 * Reference
     
     https://learn.adafruit.com/thermistor?view=all  
+    [https://www.thinksrs.com/downloads/...](https://www.thinksrs.com/downloads/programs/therm%20calc/ntccalibrator/ntccalculator.html)  
     
 * Steinhart–Hart
     
     [https://en.wikipedia.org/wiki/Steinhart...](https://en.wikipedia.org/wiki/Steinhart%E2%80%93Hart_equation)  
     [https://www.circuitbasics.com/arduino-thermistor...](https://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/)  
-    [https://robertvicol.com/tech/arduino-measuring...](https://robertvicol.com/tech/arduino-measuring-temperature-with-ntc-steinhart-hart-formula/)  
-
-* Thermistor Calculator
-    
-    [https://www.thinksrs.com/downloads/...](https://www.thinksrs.com/downloads/programs/therm%20calc/ntccalibrator/ntccalculator.html)
 
 #### Sensors
 
@@ -24,12 +20,9 @@
 
 #### Oven Controllers
 
-* Reference
-    
-    http://www.industrial-electronics.com/innovative_7.html  
-
 * Examples
     
+    http://www.industrial-electronics.com/innovative_7.html  
     http://www.solorb.com/elect/constemp/index.html  
     https://www.youtube.com/watch?v=CC9QpXVMdLE (EB #239)  
     http://techlib.com/electronics/ovenckts.htm  
