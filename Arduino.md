@@ -76,6 +76,6 @@
 
 #### Other
 
-* Read/write EEPROM (Electronoobs)
+* Read/write EEPROM
     
-    https://www.youtube.com/watch?v=Sus96TzvjT4  
+    https://www.youtube.com/watch?v=Sus96TzvjT4 (Electronoobs)  
