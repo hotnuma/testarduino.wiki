@@ -2,10 +2,6 @@
 
 #### Power supply & references
 
-* Basics
-    
-    [https://www.sonelec-musique.com/...](https://www.sonelec-musique.com/electronique_theorie_ref_tension.html)  
-
 * Typical 7805
 
     [https://aws1.discourse-cdn.com/arduino/...](https://aws1.discourse-cdn.com/arduino/original/4X/c/f/1/cf1ee8f6dd8c20878a2f42ff9287faaab5b41004.png)  
@@ -17,6 +13,7 @@
 * TL431 / LM4040
     
     https://en.wikipedia.org/wiki/TL431  
+    [https://www.sonelec-musique.com/...](https://www.sonelec-musique.com/electronique_theorie_ref_tension.html)  
     [https://upload.wikimedia.org/wikipedia/...](https://upload.wikimedia.org/wikipedia/commons/e/e3/TL431_basic_linear_regulator_options_ENG.png)  
     https://tutoduino.fr/blog-tension-de-reference/  
 
