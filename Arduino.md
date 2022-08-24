@@ -73,9 +73,3 @@
     https://playground.arduino.cc/Code/PIDLibrary/  
     https://github.com/br3ttb/Arduino-PID-Library/  
     https://github.com/PowerBroker2/ArduPID  
-
-#### Other
-
-* Read/write EEPROM
-    
-    https://www.youtube.com/watch?v=Sus96TzvjT4 (Electronoobs)  
