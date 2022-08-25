@@ -28,6 +28,28 @@
     
     [https://create.arduino.cc/projecthub/akshayjoseph666/adding-](https://create.arduino.cc/projecthub/akshayjoseph666/adding-library-in-arduino-ide-7deb01)
 
+#### Registers
+
+* Port Register Control (Electronoobs)
+    
+    https://www.youtube.com/watch?v=UhTRrjYXqPU  
+
+* Arduino register control, timers and interruptions
+    
+    https://electronoobs.com/eng_arduino_tut12.php  
+
+* Registers (SparkFunElectronics)
+    
+    https://www.youtube.com/watch?v=6q1yEb_ukw8  
+
+* Library, Port Manipulation, Bit Math, Faster PWM/ADC
+    
+    https://www.youtube.com/watch?v=EVm0qVJ56II  
+
+* Port Manipulation
+
+    https://create.arduino.cc/projecthub/Hack-star-Arduino/learn-arduino-port-manipulation-2022-wokwi-systems-simulat-10f9af  
+
 #### ADC
     
 * Arduino
