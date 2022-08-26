@@ -6,10 +6,6 @@
     
     https://www.best-microcontroller-projects.com/ppm.html
 
-* PrecisionTime RTC
-    
-    https://lygte-info.dk/project/PrecisionTime%20UK.html
-
 #### Crystal Oscillator
 
 * Basics
