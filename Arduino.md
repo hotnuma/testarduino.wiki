@@ -29,13 +29,10 @@
 
 * Port Register Control (Electronoobs)
     
+    https://electronoobs.com/eng_arduino_tut12.php  
     https://www.youtube.com/watch?v=UhTRrjYXqPU  
 
-* Arduino register control, timers and interruptions
-    
-    https://electronoobs.com/eng_arduino_tut12.php  
-
-* Registers (SparkFunElectronics)
+* Registers (SparkFun)
     
     https://www.youtube.com/watch?v=6q1yEb_ukw8  
 
