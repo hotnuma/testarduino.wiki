@@ -11,10 +11,10 @@
 
 * GPS-based frequency counter
     
-    https://github.com/JChristensen/gpsFreq  
     [https://forum.arduino.cc/t/gps-based...](https://forum.arduino.cc/t/gps-based-frequency-counter-library/142495)  
+    https://github.com/JChristensen/gpsFreq  
     https://www.lloydm.net/Demos/GPS_freq_counter.html  
-    https://www.youtube.com/watch?v=gelZwNwaGcY
+    https://www.youtube.com/watch?v=gelZwNwaGcY  
 
 * SAMD51
 
