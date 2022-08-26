@@ -2,7 +2,7 @@
 
 #### Frequency
 
-* Arduino Timers and counters
+* Arduino Timers
 
     https://www.gammon.com.au/timers  
     https://forum.arduino.cc/t/replacing-the-crystal-with-a-tcxo/606785/11  
