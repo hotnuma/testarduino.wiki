@@ -6,8 +6,8 @@
 
     https://www.gammon.com.au/timers  
     [https://forum.arduino.cc/t/replacing-the-crystal...](https://forum.arduino.cc/t/replacing-the-crystal-with-a-tcxo/606785/11)  
-    https://www.youtube.com/watch?v=NSehw7A5bzY  
-    https://www.youtube.com/watch?v=fq4rNQ84kec  
+    https://www.youtube.com/watch?v=NSehw7A5bzY (AnasKuzechie)  
+    https://www.youtube.com/watch?v=fq4rNQ84kec (AnasKuzechie)  
 
 * GPS-based frequency counter
     
