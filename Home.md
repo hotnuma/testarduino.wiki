@@ -1,13 +1,5 @@
 **[ Home | [Arduino](https://github.com/hotnuma/testarduino/wiki/Arduino) | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | [Oscillator](https://github.com/hotnuma/testarduino/wiki/Oscillator) | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 
-#### Basics
-
-* Prototyping
-    
-    [https://hackaday.com/2016/05/04/...](https://hackaday.com/2016/05/04/getting-ugly-dead-bugs-and-going-to-manhattan/)  
-    https://forums.parallax.com/discussion/163128/  
-    https://www.youtube.com/watch?v=vq968AFgPhg  
-
 #### Power supply & references
 
 * TL431 / LM4040
