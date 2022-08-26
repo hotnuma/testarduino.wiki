@@ -6,7 +6,7 @@
     
     [https://hackaday.com/2016/05/04/...](https://hackaday.com/2016/05/04/getting-ugly-dead-bugs-and-going-to-manhattan/)  
     https://forums.parallax.com/discussion/163128/  
-    https://youtu.be/vq968AFgPhg  
+    https://www.youtube.com/watch?v=vq968AFgPhg  
 
 #### Power supply & references
 
