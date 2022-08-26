@@ -32,6 +32,16 @@
     https://electronoobs.com/eng_arduino_tut12.php  
     https://www.youtube.com/watch?v=UhTRrjYXqPU  
 
+#### Buttons
+
+* Button Debounce
+    
+    https://www.youtube.com/watch?v=jYOYgU2vlSE (educ8s.tv)  
+
+* Libraries
+    
+    https://www.arduino.cc/reference/en/libraries/button/  
+
 #### ADC
     
 * Arduino
@@ -54,16 +64,6 @@
     [https://maker.pro/arduino/tutorial/...](https://maker.pro/arduino/tutorial/how-to-clean-up-noisy-sensor-data-with-a-moving-average-filter)  
     [https://docs.arduino.cc/built-in-examples/...](https://docs.arduino.cc/built-in-examples/analog/Smoothing)  
     [https://www.megunolink.com/articles/...](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/)  
-
-#### Buttons
-
-* Button Debounce
-    
-    https://www.youtube.com/watch?v=jYOYgU2vlSE (educ8s.tv)  
-
-* Libraries
-    
-    https://www.arduino.cc/reference/en/libraries/button/  
 
 #### PID Controler
 
