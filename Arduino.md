@@ -29,8 +29,8 @@
 
 * Port Register Control (Electronoobs)
     
-    https://electronoobs.com/eng_arduino_tut12.php  
     https://www.youtube.com/watch?v=UhTRrjYXqPU  
+    https://electronoobs.com/eng_arduino_tut12.php  
 
 #### Buttons
 
