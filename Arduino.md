@@ -32,18 +32,6 @@
     https://electronoobs.com/eng_arduino_tut12.php  
     https://www.youtube.com/watch?v=UhTRrjYXqPU  
 
-* Registers (SparkFun)
-    
-    https://www.youtube.com/watch?v=6q1yEb_ukw8  
-
-* Library, Port Manipulation, Bit Math, Faster PWM/ADC
-    
-    https://www.youtube.com/watch?v=EVm0qVJ56II  
-
-* Port Manipulation
-
-    https://create.arduino.cc/projecthub/Hack-star-Arduino/learn-arduino-port-manipulation-2022-wokwi-systems-simulat-10f9af  
-
 #### ADC
     
 * Arduino
