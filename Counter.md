@@ -16,13 +16,13 @@
     https://www.lloydm.net/Demos/GPS_freq_counter.html  
     https://www.youtube.com/watch?v=gelZwNwaGcY (LloydsDemos)  
 
-* SAMD51
-
-    [https://forum.arduino.cc/t/best-microcontroller...](https://forum.arduino.cc/t/best-microcontroller-for-frequency-counter-up-to-30mhz/623439)  
-
 * SN74LV8154
     
     [https://forum.arduino.cc/t/faster-frequency...](https://forum.arduino.cc/t/faster-frequency-measurement/210735)  
     https://swharden.com/blog/2019-08-03-usb-frequency-counter/  
     https://github.com/swharden/USB-Counter  
     [https://github.com/qubitqualia/SN74LV8154...](https://github.com/qubitqualia/SN74LV8154-Dual-16-bit-counter-IC-Driver-for-Arduino)  
+
+* SAMD51
+
+    [https://forum.arduino.cc/t/best-microcontroller...](https://forum.arduino.cc/t/best-microcontroller-for-frequency-counter-up-to-30mhz/623439)  
