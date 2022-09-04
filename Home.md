@@ -1,5 +1,14 @@
 **[ Home | [Arduino](https://github.com/hotnuma/testarduino/wiki/Arduino) | [Counter](https://github.com/hotnuma/testarduino/wiki/Counter) | [Oscillator](https://github.com/hotnuma/testarduino/wiki/Oscillator) | [Temperature](https://github.com/hotnuma/testarduino/wiki/Temperature) | [Transistor](https://github.com/hotnuma/testarduino/wiki/Transistor) ]**
 
+#### Fake parts
+
+* Counterfeit DS18B20
+
+    https://forums.adafruit.com/viewtopic.php?t=194165  
+    https://forums.adafruit.com/viewtopic.php?p=837610  
+    https://github.com/cpetrich/counterfeit_DS18B20  
+    https://forum.arduino.cc/t/ds18b20-stop-work-after-75-celsius/672216/3  
+
 #### Power supply & references
 
 * TL431 / LM4040
