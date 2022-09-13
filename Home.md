@@ -17,6 +17,14 @@
     
     [https://www.arrow.com/en/reference-designs/...](https://www.arrow.com/en/reference-designs/typical-application-for-lm317-adjustable-voltage-regulator-with-protection-diodes/1bac1a136587419faa7326197e788e71)  
 
+#### Comparators
+
+* LM311
+    
+    http://www.learningaboutelectronics.com/images/LM311-pinout.png  
+    https://www.ti.com/lit/ug/tidu020a/tidu020a.pdf  
+    https://circuitcellar.com/resources/comparator-hysteresis-2/  
+
 #### OP Amp
 
 * Basics of Opamp circuits (w2aew 75)
