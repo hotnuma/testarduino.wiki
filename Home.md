@@ -41,6 +41,10 @@
 
 #### Other
 
+* Standard LED caracteristics
+    
+    [https://www.astuces-pratiques.fr/imagesarticles/...](https://www.astuces-pratiques.fr/imagesarticles/24/led-et-calcul-de-la-resistance-serie-0_1.webp)  
+
 * Measure Output Impedance (w2aew 138)
     
     https://www.youtube.com/watch?v=ieAhBejHe2M  
