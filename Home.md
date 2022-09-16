@@ -41,7 +41,7 @@
 
 #### Other
 
-* Standard LED caracteristics
+* Standard LEDs
     
     [https://www.astuces-pratiques.fr/imagesarticles/...](https://www.astuces-pratiques.fr/imagesarticles/24/led-et-calcul-de-la-resistance-serie-0_1.webp)  
 
