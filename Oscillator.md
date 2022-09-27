@@ -47,6 +47,7 @@
     
     [https://wiki.analog.com/university/courses/electronics/comms](https://wiki.analog.com/university/courses/electronics/comms-lab-hartley-osc?rev=1553685232)  
     https://learnabout-electronics.org/Oscillators/osc21.php  
+    https://learnabout-electronics.org/Oscillators/osc22.php  
 
 #### Other
     
