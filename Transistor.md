@@ -6,6 +6,10 @@
     
     [https://www.electronics-notes.com/articles/analogue_circuits](https://www.electronics-notes.com/articles/analogue_circuits/transistor/circuit-types-formats.php)  
 
+* FET Transistors (w2aew 219)
+    
+    https://www.youtube.com/watch?v=oambDFa0Pr8  
+
 * Types of Transistor amplifiers (w2aew 114)
     
     https://www.youtube.com/watch?v=zXh5gMc6kyU  
