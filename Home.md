@@ -49,6 +49,10 @@
     
     https://www.youtube.com/watch?v=ieAhBejHe2M  
 
+* Capacitor & Inductor (w2aew 56)
+    
+    https://www.youtube.com/watch?v=vi24SpKYYoQ  
+
 * GPS
 
     https://github.com/jumejume1/Open-smart-GT-7U-GPS  
